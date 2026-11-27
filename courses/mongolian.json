@@ -1,0 +1,64 @@
+{
+  "course": { "title": "Mongolian", "from": "English", "to": "Монгол", "ttsLang": "mn-MN", "questions": 10 },
+  "units": [
+    {
+      "id": "basics", "title": "Basics", "icon": "🌱",
+      "lessons": [
+        {
+          "id": "greetings", "title": "Greetings", "icon": "👋",
+          "intro": "Mongolian is written in Cyrillic. Two special letters: Ө (like German ö) and Ү (like German ü).",
+          "words": [
+            "Сайн уу | Hello | sain uu",
+            "Сайн байна уу | Hello (formal) | sain baina uu",
+            "Өглөөний мэнд | Good morning | öglöönii mend",
+            "Баярлалаа | Thank you / Thanks | bayarlalaa",
+            "Баяртай | Goodbye | bayartai",
+            "Тийм | Yes | tiim",
+            "Үгүй | No | üguii",
+            "Уучлаарай | Sorry / Excuse me | uuchlaarai"
+          ],
+          "sentences": ["Тийм, баярлалаа | Yes, thank you", "Үгүй, баярлалаа | No, thank you"]
+        },
+        {
+          "id": "food", "title": "Food & Drink", "icon": "🍵",
+          "words": [
+            "ус | water | us", "цай | tea | tsai", "сүү | milk | süü", "талх | bread | talkh",
+            "мах | meat | makh", "будаа | rice | budaa", "жимс | fruit | jims", "кофе | coffee | kofe"
+          ],
+          "sentences": ["Би цай уумаар байна | I want to drink tea", "Надад ус өгнө үү | Please give me water"]
+        }
+      ],
+      "review": {
+        "id": "review-basics", "title": "Unit 1 Review", "icon": "🏁",
+        "intro": "You've finished the Basics unit. Pass this review to unlock Unit 2.",
+        "words": [
+          "Сайн уу | Hello", "Баярлалаа | Thank you", "Тийм | Yes", "Үгүй | No",
+          "ус | water", "цай | tea", "сүү | milk", "талх | bread"
+        ],
+        "sentences": ["Тийм, баярлалаа | Yes, thank you", "Би цай уумаар байна | I want to drink tea"]
+      }
+    },
+    {
+      "id": "introductions", "title": "Getting to Know People", "icon": "🙋",
+      "lessons": [
+        {
+          "id": "intro", "title": "Introductions", "icon": "🙋",
+          "words": [
+            "Би | I | bi", "Чи | you (informal) | chi", "Та | you (formal) | ta",
+            "нэр | name | ner", "хэн | who | khen", "юу | what | yuu", "энэ | this | ene"
+          ],
+          "sentences": ["Миний нэр Алекс | My name is Alex", "Таны нэр хэн бэ? | What is your name?", "Энэ юу вэ? | What is this?"]
+        }
+      ],
+      "review": {
+        "id": "review-introductions", "title": "Unit 2 Review", "icon": "🏁",
+        "intro": "Final review! Pass this to complete the course.",
+        "words": [
+          "Би | I", "Чи | you (informal)", "Та | you (formal)", "нэр | name",
+          "хэн | who", "юу | what", "энэ | this", "Сайн уу | Hello"
+        ],
+        "sentences": ["Миний нэр Алекс | My name is Alex", "Таны нэр хэн бэ? | What is your name?", "Энэ юу вэ? | What is this?"]
+      }
+    }
+  ]
+}
