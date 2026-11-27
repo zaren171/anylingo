@@ -5,7 +5,9 @@
 <!--
 LESSON FILE (lessons.json or lessons.yaml). You only list vocabulary; the app invents the questions.
 course: {title, from, to, ttsLang, questions (per lesson, default 10)}
-lessons: [{id, title, icon, intro (optional), words: [...], sentences: [...]}]
+units: [{id, title, icon, lessons: [...], review: {...lesson}}] or plain lessons: [...] for one unit
+lessons: [{id, title, icon, intro (optional), words: [...], sentences: [...], review (optional)}]
+Passing a unit's review unlocks the next unit.
 Each entry is a string "target | english | romanization (optional)", or an object {t, en, roman}.
 Use "/" in the english part for extra accepted answers: "Sorry / Excuse me".
 -->
@@ -23,17 +25,37 @@ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.4 system-ui,sans-
 .path{display:flex;flex-direction:column;align-items:center;gap:16px;margin:24px 0;flex:1}
 .node{display:flex;flex-direction:column;align-items:center;gap:2px;width:120px;padding:14px 8px;border:0;border-radius:24px;background:var(--pri);color:#fff;font-weight:700;cursor:pointer;box-shadow:0 5px 0 var(--priD)}
 .node.done{background:var(--ok);box-shadow:0 5px 0 #46a302}.ic{font-size:30px}
+.unit{border:2px solid var(--line);border-radius:16px;padding:14px;margin:14px 0;background:var(--card)}
+.unit h3{margin:0;font-size:16px}.unit .uhead{display:flex;align-items:center;gap:10px}
+.unit .mini{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:10px 0 4px}.unit .mini i{display:block;height:100%;background:var(--ok)}
+.unit .path{margin:0;gap:10px}.node.review{background:#7c3aed;box-shadow:0 5px 0 #5b21b6}.node.review.done{background:var(--ok);box-shadow:0 5px 0 #46a302}
+.node.lock{background:var(--line);color:var(--mut);box-shadow:none;cursor:not-allowed}
 .foot{display:flex;justify-content:center;gap:8px}
 .bar{flex:1;height:14px;border-radius:7px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);transition:width .3s}
 .x{background:none;border:0;color:var(--mut);font-size:20px;cursor:pointer}
 h2{margin:0 0 16px}.say{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:700;margin-bottom:16px}
 .spk{border:0;border-radius:12px;background:var(--card);font-size:20px;padding:8px 12px;cursor:pointer}
+.load{opacity:.55;cursor:progress;box-shadow:inset 0 0 0 2px var(--pri);animation:pulse .8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9;max-width:calc(100% - 32px);padding:10px 14px;border-radius:12px;background:var(--fg);color:var(--bg);font-size:13px;box-shadow:0 4px 12px #0003}
 .opt{display:block;width:100%;text-align:left;border:2px solid var(--line);border-radius:14px;padding:14px;margin:8px 0;background:var(--bg);color:var(--fg);font:17px inherit;font-family:inherit;cursor:pointer}
 .opt.sel{border-color:var(--pri);background:var(--card)}.opt.done{opacity:.35;border-color:var(--ok);pointer-events:none}.opt.bad{border-color:var(--bad);background:var(--badBg)}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .in{width:100%;font-size:20px;padding:14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--fg)}
+.pick{display:flex;align-items:center;gap:10px;margin:0 0 12px}
+.pick select{flex:1;min-width:0;padding:10px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--fg);font:16px inherit;font-family:inherit}
+.badge{display:flex;align-items:center;gap:6px;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);padding:4px 10px 4px 4px;font:700 13px inherit;font-family:inherit;cursor:pointer}
+.ava{width:28px;height:28px;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;font-size:13px;flex:none}
+.card{display:block;width:100%;text-align:left;border:2px solid var(--line);border-radius:16px;padding:14px;margin:10px 0;background:var(--bg);color:var(--fg);font:inherit;cursor:pointer}
+.card .row{display:flex;align-items:center;gap:12px}.grow{flex:1;min-width:0}
+.card .mini{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:8px}.card .mini i{display:block;height:100%;background:var(--ok)}
+.overlay{position:fixed;inset:0;z-index:20;background:#0008;display:grid;place-items:center;padding:16px}
+.modal{width:100%;max-width:400px;border-radius:18px;background:var(--bg);color:var(--fg);padding:18px;box-shadow:0 12px 40px #0004}
+.userrow{display:flex;align-items:center;gap:10px;width:100%;border:2px solid var(--line);border-radius:12px;padding:10px;margin:8px 0;background:var(--bg);color:var(--fg);font:inherit;text-align:left;cursor:pointer}
+.userrow.on{border-color:var(--pri);background:var(--card)}
 .chips,.tray,.bankw{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .chip{border:2px solid var(--line);border-bottom-width:4px;border-radius:12px;background:var(--bg);color:var(--fg);padding:8px 14px;font-size:18px;cursor:pointer}
+.chip.wide{min-width:72px;font-size:14px}
 .tray{min-height:64px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-bottom:16px}
 .foot2{position:sticky;bottom:0;margin:0 -16px -16px;padding:12px 16px 16px;background:var(--bg)}
 .fb{border-radius:12px;padding:0;margin-bottom:10px}.fb.ok{background:var(--okBg);color:#2f7a00;padding:12px}.fb.bad{background:var(--badBg);color:var(--bad);padding:12px}
@@ -46,15 +68,142 @@ const SAMPLE={"course": {"title": "Mongolian", "from": "English", "to": "Мон�
 const $=(s,r=document)=>r.querySelector(s);
 const h=(t,a={},...k)=>{const e=document.createElement(t);for(const x in a){if(a[x]===false)continue;x.startsWith('on')?e[x]=a[x]:x=='class'?e.className=a[x]:e.setAttribute(x,a[x])}e.append(...k.flat().filter(v=>v!=null&&v!==false));return e};
 const shuffle=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
-const norm=s=>String(s).toLowerCase().replace(/ё/g,'е').replace(/[.,!?;:"'«»¿¡]/g,'').replace(/\s+/g,' ').trim();
-const mount=(...n)=>$('#app').replaceChildren(...n);
-let C,S;
-const key=()=>'lingo2:'+C.course.title;
-function ld(){try{S=JSON.parse(localStorage[key()])}catch(e){}S=Object.assign({xp:0,streak:0,last:'',done:{},stats:{}},S)}
-function sv(){try{localStorage[key()]=JSON.stringify(S)}catch(e){}}
+const norm=s=>String(s).toLowerCase().replace(/\s*\([^)]*\)/g,' ').replace(/ё/g,'е').replace(/[.,!?;:"'«»¿¡]/g,'').replace(/\s+/g,' ').trim();
+const chipText=s=>String(s).toLowerCase().replace(/\s*\([^)]*\)/g,' ');
+const glyphs=s=>[...new Set([...String(s)].filter(c=>/\p{L}/u.test(c)))];
+const wordsIn=s=>norm(s).split(/\s+/).filter(w=>/\p{L}/u.test(w));
+const EXTRA={Cyrillic:'абвгдеёжзийклмнопрстуфхцчшщъыьэюяөү',Greek:'αβγδεζηθικλμνξοπρστυφχψω'};
+const script=s=>[...Object.keys(EXTRA),'Han','Hiragana','Katakana','Arabic','Hebrew'].find(k=>new RegExp('\\p{Script='+k+'}','u').test(String(s)))||'Latin';
+const coursePool=()=>[...new Set(C.all.flatMap(i=>[i.t,...i.en]).map(chipText))];
+function keysFor(answers){
+  const texts=[].concat(answers).map(chipText),sc=script(texts.join(' '));
+  const need=glyphs(texts.join(' ')),seen=new Set(need),extra=[];
+  const pool=[...new Set([...glyphs(coursePool().join(' ')),...(EXTRA[sc]||'')])];
+  for(const c of shuffle(pool.filter(c=>script(c)==sc&&!seen.has(c)))){
+    if(extra.length>=8)break;
+    seen.add(c);extra.push(c);
+  }
+  return shuffle([...need,...extra]);
+}
+function wordsFor(answers){
+  const need=[...new Set([].concat(answers).flatMap(wordsIn))],sc=script(need.join(' ')),seen=new Set(need.map(w=>w.toLowerCase())),extra=[];
+  for(const w of shuffle([...new Set(coursePool().flatMap(wordsIn))].filter(w=>script(w)==sc&&!seen.has(w.toLowerCase())))){
+    if(extra.length>=6)break;
+    seen.add(w.toLowerCase());extra.push(w);
+  }
+  return shuffle([...need,...extra]);
+}
+const mount=(...n)=>$('#app').replaceChildren(...n.filter(v=>v!=null&&v!==false));
+let C,S,LIB=[],cloudOK=true,warned=false;
+let USER='You',USERS=['You'],REMOTE=false,STORE={users:['You'],progress:{}};
+const AUDIO=new Map();
+let AC=null;
+function audio(){
+  try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state=='suspended')AC.resume();return AC}catch(e){return null}
+}
+function tone(freq,at,dur,type='sine',vol=.22){
+  const c=audio();if(!c)return;
+  const o=c.createOscillator(),g=c.createGain(),t=c.currentTime+at;
+  o.type=type;o.frequency.setValueAtTime(freq,t);
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.015);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+  o.connect(g).connect(c.destination);o.start(t);o.stop(t+dur+.02);
+}
+function sfx(kind){
+  if(kind=='ok'){tone(660,0,.12);tone(880,.08,.16)}
+  else if(kind=='bad'){tone(180,0,.18,'sawtooth',.16);tone(140,.09,.2,'sawtooth',.16)}
+  else if(kind=='win'){[523,659,784,1047].forEach((f,i)=>tone(f,i*.1,.22))}
+  else if(kind=='unit'){[523,659,784,1047,1319].forEach((f,i)=>tone(f,i*.09,.28))}
+  else if(kind=='fail'){[392,330,262].forEach((f,i)=>tone(f,i*.14,.25,'triangle',.18))}
+}
+const UKEY='lingo2:users',CKEY='lingo2:user',API=new URL('api.php',location.href).toString();
+const blank=()=>({xp:0,streak:0,last:'',done:{},stats:{}});
+const post=(a,b)=>fetch(API+'?a='+encodeURIComponent(a),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}).then(r=>r.ok?r.json():null).catch(()=>null);
+async function loadState(){
+  try{
+    const r=await fetch(API,{cache:'no-cache'});
+    if(r.ok){
+      const d=await r.json();
+      if(d&&Array.isArray(d.users)&&d.users.length){
+        REMOTE=true;STORE={users:d.users,progress:d.progress||{}};USERS=STORE.users.slice();
+        let n;try{n=localStorage[CKEY]}catch(e){}
+        USER=n&&USERS.includes(n)?n:USERS[0];
+        return;
+      }
+    }
+  }catch(e){}
+  REMOTE=false;USERS=['You'];
+  try{const u=JSON.parse(localStorage[UKEY]);if(Array.isArray(u)&&u.length)USERS=u.slice()}catch(e){}
+  try{const n=localStorage[CKEY];if(n&&USERS.includes(n))USER=n}catch(e){}
+  if(!USERS.includes(USER))USER=USERS[0];
+  STORE={users:USERS.slice(),progress:{}};
+  USERS.forEach(n=>STORE.progress[n]={});
+  Object.keys(localStorage).forEach(k=>{
+    if(!k.startsWith('lingo2:'))return;
+    const q=k.slice(7).split(':'),n=q[0];
+    let u=USERS[0],t=n;
+    if(q.length===1){if(n==='users'||n==='user')return}
+    else{t=q.slice(1).join(':');u=USERS.includes(n)?n:USERS[0]}
+    if(!t)return;
+    try{STORE.progress[u][t]=JSON.parse(localStorage[k])}catch(e){}
+  });
+}
+const saveUsers=()=>{try{localStorage[UKEY]=JSON.stringify(USERS);localStorage[CKEY]=USER}catch(e){}};
+function addUser(n){
+  n=String(n||'').trim().slice(0,40);if(!n)return;
+  if(!USERS.includes(n)){
+    USERS.push(n);STORE.users=USERS.slice();STORE.progress[n]=STORE.progress[n]||{};
+    if(REMOTE)post('users',{name:n}).then(d=>{if(d&&Array.isArray(d.users))STORE.users=d.users});
+    else saveUsers();
+  }
+  USER=n;saveUsers();
+}
+function selectUser(n){if(!USERS.includes(n))return;USER=n;saveUsers()}
+const key=()=>C&&C.course?'lingo2:'+USER+':'+C.course.title:'';
+function stateFor(title){return Object.assign(blank(),(STORE.progress[USER]||{})[title]||{})}
+function ld(){S=stateFor(C.course.title)}
+function sv(){
+  const t=C.course.title;
+  (STORE.progress[USER]||(STORE.progress[USER]={}))[t]=S;
+  if(REMOTE)post('progress',{user:USER,course:t,state:S});
+  else if(key())try{localStorage[key()]=JSON.stringify(S)}catch(e){}
+}
 const lang=()=>C.course.ttsLang||'en';
-const hasVoice=()=>'speechSynthesis' in window&&speechSynthesis.getVoices().some(v=>v.lang.toLowerCase().startsWith(lang().slice(0,2).toLowerCase()));
-function speak(t){if(!('speechSynthesis' in window))return;const u=new SpeechSynthesisUtterance(t);u.lang=lang();speechSynthesis.cancel();speechSynthesis.speak(u)}
+const ttsCfg=()=>{
+  if(!C||C.course.tts===false)return null;
+  const c=Object.assign({url:'https://freeapi.pro/api/tts',rate:-10,pitch:0},C.course.tts||{});
+  if(c.voice==null&&c.voiceIndex==null)c.voiceIndex=255;
+  return c;
+};
+const hasVoice=()=>!!ttsCfg()||('speechSynthesis' in window&&speechSynthesis.getVoices().some(v=>v.lang.toLowerCase().startsWith(lang().slice(0,2).toLowerCase())));
+function warn(m){
+  if(warned)return;warned=true;
+  const d=h('div',{class:'toast'},m);document.body.append(d);setTimeout(()=>d.remove(),5000);
+}
+async function speak(t,btn){
+  const done=()=>{if(btn){btn.classList.remove('load');btn.disabled=false;btn.removeAttribute('aria-busy')}};
+  if(btn){btn.classList.add('load');btn.disabled=true;btn.setAttribute('aria-busy','true')}
+  const cfg=ttsCfg();
+  if(cfg&&cloudOK){
+    try{
+      let u=AUDIO.get(t);
+      if(!u){
+        const body={text:t,rate:cfg.rate,pitch:cfg.pitch};
+        if(cfg.voice!=null)body.voice=cfg.voice;else body.voiceIndex=cfg.voiceIndex;
+        const r=await fetch(cfg.url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+        if(!r.ok)throw Error(r.status);
+        const b=await r.blob();if(!b.size)throw Error('empty audio');
+        u=URL.createObjectURL(b);AUDIO.set(t,u);
+      }
+      await new Audio(u).play();done();return;
+    }catch(e){cloudOK=false;warn('Cloud speech unavailable — using browser voice instead.')}
+  }
+  if(!('speechSynthesis' in window)){done();warn('No speech support in this browser.');return}
+  const v=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith(lang().slice(0,2).toLowerCase()));
+  if(!v){done();warn('No '+lang()+' voice installed and cloud speech is unavailable.');return}
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(t);u.lang=lang();u.voice=v;u.onstart=done;u.onerror=done;speechSynthesis.speak(u);
+  setTimeout(done,3000);
+}
 
 function item(x,kind,lid){
   if(typeof x=='string'){const p=x.split('|').map(s=>s.trim());x={t:p[0],en:p[1],roman:p[2]}}
@@ -62,15 +211,37 @@ function item(x,kind,lid){
   if(!x.t||!en.length)throw Error('Bad entry: '+JSON.stringify(x));
   return{k:x.t,t:x.t,en,roman:x.roman,kind,lid};
 }
-function setCourse(d){
-  if(!d||!Array.isArray(d.lessons))throw Error('Lesson file needs a "lessons" list');
+const reviewOf=u=>u.lessons.find(l=>l.review);
+function prepare(d){
+  if(!d||!Array.isArray(d.lessons)&&!Array.isArray(d.units))throw Error('Lesson file needs a "lessons" or "units" list');
   d.course=d.course||{title:'My Course'};
+  if(!Array.isArray(d.units)||!d.units.length)d.units=[{id:'all',title:'Lessons',icon:'📚',lessons:d.lessons||[]}];
+  d.units.forEach((u,ui)=>{
+    u.id=u.id||'u'+ui;
+    const rows=[...(u.lessons||[])];
+    if(u.review&&typeof u.review=='object'&&!rows.some(l=>l.review))rows.push(Object.assign({id:u.id+'-review',title:'Unit Review',icon:'🏁',review:true},u.review));
+    u.lessons=rows;
+    rows.forEach(l=>{l.unit=u.id;l.unitTitle=u.title||'Unit '+(ui+1)});
+  });
+  d.lessons=d.units.flatMap(u=>u.lessons);
   d.lessons.forEach((l,i)=>{
     l.id=l.id||'l'+i;
     l.items=[...(l.words||[]).map(x=>item(x,'w',l.id)),...(l.sentences||[]).map(x=>item(x,'s',l.id))];
     if(!l.items.length)throw Error('Lesson "'+l.title+'" has no words or sentences');
   });
-  C=d;C.all=d.lessons.flatMap(l=>l.items);ld();home();
+  if(!d.lessons.length)throw Error('Course has no lessons');
+  return d;
+}
+function unitOpen(i){
+  if(i<=0)return true;
+  const prev=C.units[i-1],r=reviewOf(prev);
+  return r?!!S.done[r.id]:prev.lessons.every(l=>S.done[l.id]);
+}
+function lessonOpen(l){const i=C.units.findIndex(u=>u.lessons.includes(l));return i<0||unitOpen(i)}
+function lessonOpenById(id){const l=C.lessons.find(x=>x.id==id);return !l||lessonOpen(l)}
+function setCourse(d,open=true){
+  C=prepare(d);C.all=C.lessons.flatMap(l=>l.items);AUDIO.clear();cloudOK=true;warned=false;ld();
+  if(open)courseHome();else home();
 }
 function parse(t,n=''){
   if(/\.json$/i.test(n)||t.trim()[0]=='{')return JSON.parse(t);
@@ -79,10 +250,26 @@ function parse(t,n=''){
 }
 async function loadFile(f){if(!f)return;try{setCourse(parse(await f.text(),f.name))}catch(e){alert('Could not load: '+e.message)}}
 async function init(){
-  for(const f of['lessons.json','lessons.yaml']){
-    try{const r=await fetch(f,{cache:'no-cache'});if(r.ok)return setCourse(parse(await r.text(),f))}catch(e){}
+  await loadState();
+  try{
+    const r=await fetch('courses/index.json',{cache:'no-cache'});
+    if(r.ok){
+      const m=await r.json(),files=(Array.isArray(m)?m:m.courses||[]).map(x=>typeof x=='string'?x:x.file).filter(Boolean);
+      LIB=(await Promise.all(files.map(async f=>{
+        try{
+          const rr=await fetch('courses/'+f,{cache:'no-cache'});
+          return rr.ok?{file:f,data:prepare(parse(await rr.text(),f))}:null;
+        }catch(e){return null}
+      }))).filter(Boolean);
+    }
+  }catch(e){}
+  if(!LIB.length){
+    for(const f of['lessons.json','lessons.yaml']){
+      try{const r=await fetch(f,{cache:'no-cache'});if(r.ok){LIB=[{file:f,data:prepare(parse(await r.text(),f))}];break}}catch(e){}
+    }
   }
-  setCourse(SAMPLE);
+  if(!LIB.length)LIB=[{file:'sample',data:prepare(SAMPLE)}];
+  home();
 }
 
 /* ---- question generator: turns vocabulary into exercises ---- */
@@ -120,27 +307,83 @@ function gen(it){
 }
 
 /* ---- screens ---- */
+function badge(){
+  return h('button',{class:'badge',onclick:usersModal},h('span',{class:'ava'},(USER||'?').trim()[0].toUpperCase()),USER);
+}
+function usersModal(){
+  const wrap=h('div',{class:'overlay',onclick:e=>{if(e.target===e.currentTarget)wrap.remove()}});
+  const name=h('input',{class:'in',placeholder:'New user name',autocomplete:'off'});
+  const use=n=>{selectUser(n);wrap.remove();if(C)ld();home()};
+  const add=()=>{const n=name.value.trim();if(!n)return;addUser(n);use(n)};
+  name.onkeydown=e=>{if(e.key=='Enter')add()};
+  const list=h('div',{},USERS.map(n=>h('button',{class:'userrow'+(n==USER?' on':''),onclick:()=>use(n)},
+    h('span',{class:'ava'},n.trim()[0].toUpperCase()),n)));
+  wrap.append(h('div',{class:'modal'},h('h2',{},'Users'),list,
+    h('div',{style:'display:flex;gap:8px;margin-top:14px'},name,h('button',{class:'btn',style:'width:auto',onclick:add},'Add')),
+    h('div',{class:'foot',style:'margin-top:14px'},h('button',{class:'link',onclick:()=>wrap.remove()},'Close'))));
+  document.body.append(wrap);
+  setTimeout(()=>name.focus());
+}
 function home(){
   const f=h('input',{type:'file',accept:'.json,.yaml,.yml,.txt',style:'display:none',onchange:e=>loadFile(e.target.files[0])});
+  const sums=LIB.map(c=>stateFor((c.data.course&&c.data.course.title)||c.file));
+  const total=sums.reduce((a,s)=>a+(s.xp||0),0),streak=sums.reduce((a,s)=>Math.max(a,s.streak||0),0);
   mount(
-    h('div',{class:'top'},h('span',{class:'logo'},C.course.title||'Lingo'),h('span',{},'🔥 '+S.streak),h('span',{},'⭐ '+S.xp)),
-    h('p',{class:'mut'},[C.course.from,C.course.to].filter(Boolean).join(' → ')+` · ${C.all.length} words & phrases`),
-    h('div',{class:'path'},C.lessons.map((l,i)=>h('button',{class:'node'+(S.done[l.id]?' done':''),style:`margin-left:${[0,60,0,-60][i%4]}px`,onclick:()=>intro(l)},
-      h('span',{class:'ic'},l.icon||'📘'),h('span',{},l.title),S.done[l.id]?h('small',{},'✓ done'):null))),
-    h('button',{class:'btn',onclick:()=>run({title:'Practice'},C.all,15)},'💪 PRACTICE EVERYTHING'),
+    h('div',{class:'top'},h('span',{class:'logo'},'Lingo'),badge()),
+    h('p',{class:'mut'},`⭐ ${total} XP · 🔥 ${streak} day streak`),
+    h('h2',{},'Courses'),
+    h('div',{},LIB.map((c,i)=>{
+      const co=c.data.course||{},title=co.title||c.file,st=sums[i],n=c.data.lessons.length;
+      const units=c.data.units||[],uc=units.filter(u=>{const r=reviewOf(u);return r?st.done[r.id]:u.lessons.every(l=>st.done[l.id])}).length;
+      const done=c.data.lessons.filter(l=>st.done[l.id]).length,pct=n?Math.round(done/n*100):0;
+      return h('button',{class:'card',onclick:()=>setCourse(c.data)},
+        h('div',{class:'row'},h('span',{class:'ic'},co.icon||'📘'),
+          h('div',{class:'grow'},h('b',{},title),
+            h('div',{class:'mut'},[co.from,co.to].filter(Boolean).join(' → ')||n+' lessons'),
+            h('div',{class:'mut'},`${done}/${n} lessons · 🏅 ${uc}/${units.length} units`),
+            h('div',{class:'mini'},h('i',{style:`width:${pct}%`}))),
+          h('div',{class:'mut',style:'text-align:right'},st.xp+' XP')));
+    })),
+    h('div',{class:'foot'},h('button',{class:'link',onclick:()=>f.click()},'Load lesson file'),f)
+  );
+}
+function courseHome(){
+  const f=h('input',{type:'file',accept:'.json,.yaml,.yml,.txt',style:'display:none',onchange:e=>loadFile(e.target.files[0])});
+  const openItems=C.units.filter((u,i)=>unitOpen(i)).flatMap(u=>u.lessons).flatMap(l=>l.items);
+  mount(
+    h('div',{class:'top'},h('button',{class:'x',onclick:home},'←'),h('b',{class:'logo'},C.course.title||'Lingo'),badge()),
+    h('p',{class:'mut'},[C.course.from,C.course.to].filter(Boolean).join(' → ')+` · ${C.units.length} units · ${C.all.length} words & phrases · ⭐ ${S.xp}`),
+    h('div',{},C.units.map((u,i)=>{
+      const open=unitOpen(i),r=reviewOf(u),n=u.lessons.length,done=u.lessons.filter(l=>S.done[l.id]).length;
+      const pct=n?Math.round(done/n*100):0,complete=r?!!S.done[r.id]:n>0&&done===n;
+      const status=complete?'✅ Unit complete':open?`${done}/${n} lessons`:'🔒 Finish the previous unit to unlock';
+      return h('section',{class:'unit'},
+        h('div',{class:'uhead'},h('span',{class:'ic'},u.icon||(complete?'🏆':open?'📚':'🔒')),
+          h('div',{class:'grow'},h('h3',{},`Unit ${i+1}: ${u.title||''}`),h('div',{class:'mut'},status)),
+          h('div',{class:'mut',style:'text-align:right'},complete?'🏆':open?'':'🔒')),
+        h('div',{class:'mini'},h('i',{style:`width:${pct}%`})),
+        h('div',{class:'path'},u.lessons.map((l,j)=>h('button',{
+          class:'node'+(S.done[l.id]?' done':'')+(l.review?' review':'')+(open?'':' lock'),
+          style:`margin-left:${[0,40,0,-40][j%4]}px`,disabled:!open,onclick:()=>open&&intro(l)
+        },h('span',{class:'ic'},open?(l.icon||(l.review?'🏁':'📘')):'🔒'),
+          h('span',{},l.title),S.done[l.id]?h('small',{},'✓ done'):l.review?h('small',{},'review'):null))))
+    })),
+    h('button',{class:'btn',onclick:()=>run({title:'Practice'},openItems,15)},'💪 PRACTICE EVERYTHING'),
     h('div',{class:'foot'},h('button',{class:'link',onclick:()=>f.click()},'Load lesson file'),
-      h('button',{class:'link',onclick:()=>{if(confirm('Reset all progress for this course?')){S={xp:0,streak:0,last:'',done:{},stats:{}};sv();home()}}},'Reset progress'),f));
+      h('button',{class:'link',onclick:()=>{if(confirm('Reset all progress for this course?')){S=blank();sv();courseHome()}}},'Reset progress'),f));
 }
 function intro(l){
-  mount(h('div',{class:'top'},h('button',{class:'x',onclick:home},'←'),h('b',{class:'logo'},(l.icon||'')+' '+l.title)),
+  if(!lessonOpen(l))return courseHome();
+  mount(h('div',{class:'top'},h('button',{class:'x',onclick:courseHome},'←'),h('b',{class:'logo'},(l.icon||'')+' '+l.title)),
     h('div',{class:'body'},l.intro?h('p',{},l.intro):null,
-      l.items.map(i=>h('div',{class:'wl'},h('button',{class:'spk',onclick:()=>speak(i.t)},'🔊'),
+      l.items.map(i=>h('div',{class:'wl'},h('button',{class:'spk',onclick:e=>speak(i.t,e.currentTarget)},'🔊'),
         h('div',{},h('b',{},i.t),i.roman?h('small',{class:'mut'},'  '+i.roman):null,h('div',{class:'mut'},i.en.join(' / ')))))),
     h('div',{class:'foot2'},h('button',{class:'btn',onclick:()=>run(l,l.items,C.course.questions||10)},'START')));
 }
 
 function run(l,items,n){
-  const q=pick(items,n).map(gen),N=q.length;let done=0,hearts=5,miss=0;
+  if(l&&l.id&&!lessonOpenById(l.id))return courseHome();
+  const q=pick(items,n).map(gen),N=q.length;let done=0,hearts=5,miss=0,noListen=false,listenTimer=null;
   const again=()=>run(l,items,n);
   const next=()=>hearts<1?finish(l,false,miss,again):!q.length?finish(l,true,miss,again):show(q.shift());
   function show(ex){
@@ -149,8 +392,17 @@ function run(l,items,n){
     const btn=h('button',{class:'btn',disabled:'',onclick:go},'CHECK');
     const barI=h('i',{style:`width:${done/N*100}%`}),hp=h('b',{},'❤️ '+hearts);
     const setReady=(v,a)=>{ans=a;ready=v;v?btn.removeAttribute('disabled'):btn.setAttribute('disabled','')};
-    body.append(h('h2',{},ex.prompt),ex.text?h('div',{class:'say'},h('button',{class:'spk',onclick:()=>speak(ex.text)},'🔊'),ex.hide?null:h('span',{},ex.text)):null);
-    if(ex.hide)setTimeout(()=>speak(ex.text),300);
+    body.append(h('h2',{},ex.prompt),ex.text?h('div',{class:'say'},h('button',{class:'spk',onclick:e=>speak(ex.text,e.currentTarget)},'🔊'),ex.hide?null:h('span',{},ex.text)):null);
+    if(ex.hide&&!noListen){
+      listenTimer=setTimeout(()=>{if(!noListen)speak(ex.text)},300);
+      const skip=()=>{
+        noListen=true;clearTimeout(listenTimer);
+        if('speechSynthesis' in window)speechSynthesis.cancel();
+        for(let i=q.length-1;i>=0;i--)if(q[i].hide)q.splice(i,1);
+        next();
+      };
+      fb.append(h('button',{class:'link',style:'font-weight:500;color:var(--mut)',onclick:skip},"Can't Listen Right Now"));
+    }
 
     if(ex.type=='choice'){
       body.append(...shuffle(ex.options).map(o=>h('button',{class:'opt',onclick:e=>{body.querySelectorAll('.opt').forEach(b=>b.classList.remove('sel'));e.currentTarget.classList.add('sel');setReady(true,o)}},o)));
@@ -158,7 +410,17 @@ function run(l,items,n){
     }else if(ex.type=='type'){
       const inp=h('input',{class:'in',autocomplete:'off',autocapitalize:'off',spellcheck:'false',placeholder:'Type your answer',
         oninput:()=>setReady(inp.value.trim()!='',inp.value),onkeydown:e=>{if(e.key=='Enter'&&ready)go()}});
-      body.append(inp,h('div',{class:'chips'},['ө','ү','ё'].map(c=>h('button',{class:'chip',onclick:()=>{inp.value+=c;inp.oninput();inp.focus()}},c))));
+      const at=()=>[inp.selectionStart??inp.value.length,inp.selectionEnd??inp.value.length];
+      const set=(v,p)=>{inp.value=v;inp.focus();inp.setSelectionRange(p,p);inp.oninput()};
+      const insert=(v,p)=>{const [a,b]=at();set(inp.value.slice(0,a)+v+inp.value.slice(b),a+p)};
+      const insertWord=w=>{const [a,b]=at(),l=inp.value.slice(0,a),r=inp.value.slice(b),pre=l&&!/\s$/.test(l)?' ':'',post=r&&/^\s/.test(r)?'':' ';set(l+pre+w+post+r,a+pre.length+w.length+post.length)};
+      const backspace=()=>{const [a,b]=at(),p=b>a?a:Math.max(0,a-1);set(b>a?inp.value.slice(0,a)+inp.value.slice(b):inp.value.slice(0,p)+inp.value.slice(a),p)};
+      const multi=[].concat(ex.answer).some(a=>wordsIn(a).length>1);
+      const keys=(multi?wordsFor(ex.answer):keysFor(ex.answer)).map(c=>h('button',{class:'chip'+(multi?' wide':''),onclick:()=>multi?insertWord(c):insert(c,c.length)},c));
+      if(keys.length)keys.push(h('button',{class:'chip wide',onclick:()=>insert(' ',1)},'space'),
+        h('button',{class:'chip wide',onclick:backspace},'⌫'));
+      body.append(inp);
+      if(keys.length)body.append(h('div',{class:'chips'},keys));
       setTimeout(()=>inp.focus());
       judge=()=>{const A=[].concat(ex.answer);return{ok:A.some(a=>norm(a)==norm(ans)),right:A[0]}};
     }else if(ex.type=='words'){
@@ -175,7 +437,7 @@ function run(l,items,n){
       let a=null,left=ex.pairs.length,pick=null;
       const col=(arr,side)=>h('div',{},arr.map(t=>h('button',{class:'opt c'+side,onclick:e=>{
         const b=e.currentTarget;
-        if(side==0){body.querySelectorAll('.c0.sel').forEach(x=>x.classList.remove('sel'));a=t;pick=b;b.classList.add('sel');speak(t)}
+        if(side==0){body.querySelectorAll('.c0.sel').forEach(x=>x.classList.remove('sel'));a=t;pick=b;b.classList.add('sel');speak(t,b)}
         else if(a!=null){
           if(ex.pairs.some(p=>p[0]==a&&p[1]==t)){pick.classList.remove('sel');pick.classList.add('done');b.classList.add('done');if(!--left)setReady(true,1)}
           else{mist++;b.classList.add('bad');setTimeout(()=>b.classList.remove('bad'),500);pick.classList.remove('sel')}
@@ -190,27 +452,32 @@ function run(l,items,n){
       checked=true;body.classList.add('locked');
       const r=judge(),s=S.stats[ex.item.k]||(S.stats[ex.item.k]={ok:0,bad:0});
       if(r.ok){done++;s.ok++}else{hearts--;miss++;s.bad++;q.push(gen(ex.item))}
-      sv();
+      sfx(r.ok?'ok':'bad');sv();
       barI.style.width=done/N*100+'%';hp.textContent='❤️ '+hearts;
       fb.className='fb '+(r.ok?'ok':'bad');
-      fb.replaceChildren(h('b',{},r.ok?['Great!','Correct!','Nice one!'][Math.random()*3|0]:'Correct answer:'),r.ok?null:h('div',{},r.right));
+      fb.replaceChildren(h('b',{},r.ok?['Great!','Correct!','Nice one!'][Math.random()*3|0]:'Correct answer:'),...(r.ok?[]:[h('div',{},r.right)]));
       btn.textContent='CONTINUE';btn.removeAttribute('disabled');
     }
-    mount(h('div',{class:'top'},h('button',{class:'x',onclick:()=>confirm('Quit this lesson?')&&home()},'✕'),h('div',{class:'bar'},barI),hp),body,h('div',{class:'foot2'},fb,btn));
+    mount(h('div',{class:'top'},h('button',{class:'x',onclick:()=>confirm('Quit this lesson?')&&courseHome()},'✕'),h('div',{class:'bar'},barI),hp),body,h('div',{class:'foot2'},fb,btn));
   }
   next();
 }
 function finish(l,won,miss,again){
-  let xp=0;
+  let xp=0,unit=null;
   if(won){
-    xp=10+(miss?0:5);S.xp+=xp;if(l.id)S.done[l.id]=true;
+    xp=10+(miss?0:5);if(l&&l.review)xp+=25;
+    S.xp+=xp;if(l&&l.id)S.done[l.id]=true;
+    unit=l&&l.unit?C.units.find(u=>u.id==l.unit):null;
     const t=new Date().toDateString(),y=new Date(Date.now()-864e5).toDateString();
     if(S.last!=t){S.streak=S.last==y?S.streak+1:1;S.last=t}
     sv();
   }
-  mount(h('div',{class:'center'},h('div',{class:'big'},won?'🎉':'💔'),h('h2',{},won?'Lesson complete!':'Out of hearts'),
-    won?h('p',{},`+${xp} XP`+(miss?'':' · Perfect!')):h('p',{class:'mut'},'Practice makes perfect. Try again!'),
-    h('button',{class:'btn',onclick:home},'CONTINUE'),h('button',{class:'link',onclick:again},won?'Go again (new questions)':'Try again')));
+  const uDone=!!(won&&l&&l.review),nextUnit=unit&&C.units[C.units.indexOf(unit)+1];
+  const title=!won?'Out of hearts':uDone?(nextUnit?'Unit complete! Next unit unlocked':'Course complete!'):'Lesson complete!';
+  sfx(!won?'fail':uDone?'unit':'win');
+  mount(h('div',{class:'center'},h('div',{class:'big'},uDone?'🏆':won?'🎉':'💔'),h('h2',{},title),
+    won?h('p',{},`+${xp} XP`+(uDone?' · Unit review bonus!':miss?'':' · Perfect!')):h('p',{class:'mut'},'Practice makes perfect. Try again!'),
+    h('button',{class:'btn',onclick:courseHome},'CONTINUE'),h('button',{class:'link',onclick:again},won?'Go again (new questions)':'Try again')));
 }
 init();
 </script></body></html>
