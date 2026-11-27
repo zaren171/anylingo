@@ -1,63 +1,1761 @@
 {
-  "course": { "title": "Mongolian", "from": "English", "to": "Монгол", "ttsLang": "mn-MN", "questions": 10 },
+  "course": {
+    "title": "Mongolian",
+    "from": "English",
+    "to": "Монгол",
+    "ttsLang": "mn-MN",
+    "questions": 10
+  },
   "units": [
     {
-      "id": "basics", "title": "Basics", "icon": "🌱",
+      "id": "foundations",
+      "title": "Foundations & Greetings",
+      "icon": "🌱",
       "lessons": [
         {
-          "id": "greetings", "title": "Greetings", "icon": "👋",
-          "intro": "Mongolian is written in Cyrillic. Two special letters: Ө (like German ö) and Ү (like German ü).",
+          "id": "greetings",
+          "title": "Greetings & Politeness",
+          "icon": "👋",
+          "intro": "Mongolian uses Cyrillic with two extra vowels: Ө (like German ö) and Ү (like German ü). Use Та when speaking respectfully or to strangers.",
           "words": [
-            "Сайн уу | Hello | sain uu",
+            "Сайн уу | Hello (informal) | sain uu",
             "Сайн байна уу | Hello (formal) | sain baina uu",
             "Өглөөний мэнд | Good morning | öglöönii mend",
-            "Баярлалаа | Thank you / Thanks | bayarlalaa",
+            "Өдрийн мэнд | Good afternoon | ödriin mend",
+            "Оройн мэнд | Good evening | oroin mend",
+            "Баярлалаа | Thank you | bayarlalaa",
             "Баяртай | Goodbye | bayartai",
             "Тийм | Yes | tiim",
-            "Үгүй | No | üguii",
+            "Үгүй | No | ügüi",
             "Уучлаарай | Sorry / Excuse me | uuchlaarai"
           ],
-          "sentences": ["Тийм, баярлалаа | Yes, thank you", "Үгүй, баярлалаа | No, thank you"]
+          "sentences": [
+            "Сайн байна уу, баярлалаа | Hello, thank you",
+            "Тийм, баярлалаа | Yes, thank you",
+            "Үгүй, баярлалаа | No, thank you",
+            "Уучлаарай, баяртай | Excuse me, goodbye"
+          ]
         },
         {
-          "id": "food", "title": "Food & Drink", "icon": "🍵",
+          "id": "pronouns",
+          "title": "Pronouns & People",
+          "icon": "🙋",
+          "intro": "Mongolian does not distinguish grammatical gender—тэр means he, she, or it depending on context.",
           "words": [
-            "ус | water | us", "цай | tea | tsai", "сүү | milk | süü", "талх | bread | talkh",
-            "мах | meat | makh", "будаа | rice | budaa", "жимс | fruit | jims", "кофе | coffee | kofe"
+            "би | I | bi",
+            "чи | you (informal) | chi",
+            "та | you (formal) | ta",
+            "тэр | he / she / it | ter",
+            "бид | we | bid",
+            "та нар | you (plural) | ta nar",
+            "тэд | they | ted",
+            "нэр | name | ner",
+            "хүн | person | khün",
+            "найз | friend | naiz"
           ],
-          "sentences": ["Би цай уумаар байна | I want to drink tea", "Надад ус өгнө үү | Please give me water"]
+          "sentences": [
+            "Би сайн байна | I am well",
+            "Та сайн байна уу? | How are you?",
+            "Тэр миний найз | He/She is my friend",
+            "Бид найзууд | We are friends"
+          ]
+        },
+        {
+          "id": "questions",
+          "title": "Core Question Words",
+          "icon": "❓",
+          "intro": "Open questions end with the question particle бэ (after м, н, л) or вэ (after vowels and other consonants).",
+          "words": [
+            "хэн | who | khen",
+            "юу | what | yuu",
+            "хаана | where | khaana",
+            "хэзээ | when | khezee",
+            "яагаад | why | yaagaad",
+            "ямар | what kind / how | yamar",
+            "хэд | how many | khed",
+            "хэрхэн | how | kherkhen",
+            "энэ | this | ene",
+            "тэр | that | ter"
+          ],
+          "sentences": [
+            "Энэ юу вэ? | What is this?",
+            "Тэр хэн бэ? | Who is that?",
+            "Та хаана байна вэ? | Where are you?",
+            "Таны нэр хэн бэ? | What is your name?"
+          ]
+        },
+        {
+          "id": "connectors",
+          "title": "Essential Connectors",
+          "icon": "🔗",
+          "intro": "Mongolian is Subject-Object-Verb (SOV), and small particles like нь mark the topic of a sentence.",
+          "words": [
+            "ба | and | ba",
+            "болон | and / as well as | bolon",
+            "эсвэл | or | esvel",
+            "харин | but / however | kharin",
+            "гэхдээ | but / though | gekhdee",
+            "бас | also / too | bas",
+            "маш | very | mash",
+            "зөвхөн | only | zövkhön",
+            "одоо | now | odoo",
+            "энд | here | end"
+          ],
+          "sentences": [
+            "Би бас сайн байна | I am also well",
+            "Энэ маш сайн | This is very good",
+            "Тэр одоо энд байна | He/She is here now",
+            "Цай эсвэл кофе? | Tea or coffee?"
+          ]
+        },
+        {
+          "id": "existence",
+          "title": "Being & Having",
+          "icon": "✨",
+          "intro": "Mongolian expresses 'to have' using the dative-locative case (Надад = to me) plus байна (exists/is).",
+          "words": [
+            "байна | is / exists | baina",
+            "байхгүй | is not / does not have | baikhgüi",
+            "миний | my | minii",
+            "чиний | your (informal) | chinii",
+            "таны | your (formal) | tany",
+            "түүний | his / her | tüünii",
+            "надад | to me / I have | nadad",
+            "чамд | to you / you have | chamd",
+            "танд | to you (formal) | tand",
+            "тэнд | there | tend"
+          ],
+          "sentences": [
+            "Миний нэр Болд | My name is Bold",
+            "Надад найз байна | I have a friend",
+            "Тэнд хүн байхгүй | There is nobody there",
+            "Таны найз энд байна уу? | Is your friend here?"
+          ]
+        },
+        {
+          "id": "polite-phrases",
+          "title": "Everyday Courtesy",
+          "icon": "🤝",
+          "intro": "Adding уу or үү at the end of a statement turns it into a yes/no question depending on vowel harmony.",
+          "words": [
+            "зүгээр | okay / fine | zügeer",
+            "сайн | good / well | sain",
+            "муу | bad | muu",
+            "ойлголоо | understood | oilgoloo",
+            "мэдэхгүй | don't know | medekhgüi",
+            "болно | okay / allowed | bolno",
+            "болохгүй | not allowed / cannot | bolokhgüi",
+            "туслаарай | please help | tuslaarai",
+            "түр хүлээгээрэй | please wait a moment | tür khüleegeerei",
+            "баяртай уулзъя | see you later | bayartai uulzya"
+          ],
+          "sentences": [
+            "Би ойлголоо, баярлалаа | I understood, thank you",
+            "Уучлаарай, би мэдэхгүй | Sorry, I don't know",
+            "Энд болох уу? | Is it okay here?",
+            "Зүгээр, зүгээр | It's fine, no problem"
+          ]
         }
       ],
       "review": {
-        "id": "review-basics", "title": "Unit 1 Review", "icon": "🏁",
-        "intro": "You've finished the Basics unit. Pass this review to unlock Unit 2.",
+        "id": "review-foundations",
+        "title": "Unit 1 Review",
+        "icon": "🏁",
+        "intro": "You've finished Foundations & Greetings. Pass this review to unlock Unit 2.",
         "words": [
-          "Сайн уу | Hello", "Баярлалаа | Thank you", "Тийм | Yes", "Үгүй | No",
-          "ус | water", "цай | tea", "сүү | milk", "талх | bread"
+          "Сайн байна уу | Hello (formal) | sain baina uu",
+          "Баярлалаа | Thank you | bayarlalaa",
+          "Уучлаарай | Sorry / Excuse me | uuchlaarai",
+          "хэн | who | khen",
+          "юу | what | yuu",
+          "хаана | where | khaana",
+          "байна | is / exists | baina",
+          "байхгүй | is not / does not have | baikhgüi",
+          "надад | to me / I have | nadad",
+          "ойлголоо | understood | oilgoloo"
         ],
-        "sentences": ["Тийм, баярлалаа | Yes, thank you", "Би цай уумаар байна | I want to drink tea"]
+        "sentences": [
+          "Таны нэр хэн бэ? | What is your name?",
+          "Энэ юу вэ? | What is this?",
+          "Тэр одоо энд байна | He/She is here now",
+          "Уучлаарай, би мэдэхгүй | Sorry, I don't know"
+        ]
       }
     },
     {
-      "id": "introductions", "title": "Getting to Know People", "icon": "🙋",
+      "id": "objects-food",
+      "title": "Everyday Objects & Food",
+      "icon": "🍵",
       "lessons": [
         {
-          "id": "intro", "title": "Introductions", "icon": "🙋",
+          "id": "drinks",
+          "title": "Drinks & Ordering",
+          "icon": "🥤",
+          "intro": "To say 'I want to [verb]', attach -маар/-мээр/-моор/-мөөр to the verb stem followed by байна.",
           "words": [
-            "Би | I | bi", "Чи | you (informal) | chi", "Та | you (formal) | ta",
-            "нэр | name | ner", "хэн | who | khen", "юу | what | yuu", "энэ | this | ene"
+            "ус | water | us",
+            "цай | tea | tsai",
+            "сүү | milk | süü",
+            "кофе | coffee | kofe",
+            "шүүс | juice | shüüs",
+            "айраг | fermented mare's milk | airag",
+            "уух | to drink | uukh",
+            "халуун | hot | khaluun",
+            "хүйтэн | cold | khüiten",
+            "аяга | cup / bowl | ayaga"
           ],
-          "sentences": ["Миний нэр Алекс | My name is Alex", "Таны нэр хэн бэ? | What is your name?", "Энэ юу вэ? | What is this?"]
+          "sentences": [
+            "Би цай уумаар байна | I want to drink tea",
+            "Надад ус өгнө үү | Please give me water",
+            "Нэг аяга кофе | One cup of coffee",
+            "Сүүтэй цай халуун байна | Milk tea is hot"
+          ]
+        },
+        {
+          "id": "staple-foods",
+          "title": "Staple Foods",
+          "icon": "🥟",
+          "intro": "Mongolian cuisine centers on meat, dairy, and flour staples—бууз (steamed dumplings) and хуушуур (fried meat pies) are everyday favorites.",
+          "words": [
+            "хоол | food / meal | khool",
+            "талх | bread | talkh",
+            "мах | meat | makh",
+            "будаа | rice | budaa",
+            "гурил | flour / noodles | guril",
+            "бууз | steamed dumplings | buuz",
+            "хуушуур | fried meat pie | khuushuur",
+            "шөл | soup | shöl",
+            "өндөг | egg | öndög",
+            "бяслаг | cheese | byaslag"
+          ],
+          "sentences": [
+            "Би хоол идмээр байна | I want to eat food",
+            "Энэ шөл маш амттай | This soup is very delicious",
+            "Надад талх, бяслаг байна | I have bread and cheese",
+            "Бууз халуун байна | The dumplings are hot"
+          ]
+        },
+        {
+          "id": "fruits-veggies",
+          "title": "Fruits & Vegetables",
+          "icon": "🍎",
+          "intro": "Notice how plural suffixes (-ууд/-үүд) attach directly to nouns when specifying multiple items.",
+          "words": [
+            "жимс | fruit | jims",
+            "алим | apple | alim",
+            "гадил | banana | gadil",
+            "ногоо | vegetable | nogoo",
+            "төмс | potato | töms",
+            "лууван | carrot | luuvan",
+            "сонгино | onion | songino",
+            "давс | salt | davs",
+            "элсэн чихэр | sugar | elsen chikher",
+            "тос | oil / butter | tos"
+          ],
+          "sentences": [
+            "Би алим идмээр байна | I want to eat an apple",
+            "Шөлөнд давс байна уу? | Is there salt in the soup?",
+            "Төмс, лууван энд байна | Potatoes and carrots are here",
+            "Чихэргүй цай уумаар байна | I want to drink tea without sugar"
+          ]
+        },
+        {
+          "id": "tastes-meals",
+          "title": "Meals & Tastes",
+          "icon": "🍽️",
+          "intro": "Attach -тай/-тэй/-той to a noun to mean 'with [noun]' (e.g., амт = taste → амттай = tasty/delicious).",
+          "words": [
+            "өглөөний цай | breakfast | öglöönii tsai",
+            "өдрийн хоол | lunch | ödriin khool",
+            "оройн хоол | dinner | oroin khool",
+            "идэх | to eat | idekh",
+            "амттай | delicious / tasty | amttai",
+            "чихэрлэг | sweet | chikherleg",
+            "шорвог | salty | shorvog",
+            "халуун ногоотой | spicy | khaluun nogootoi",
+            "өлсөх | to be hungry | ölsökh",
+            "цангах | to be thirsty | tsangakh"
+          ],
+          "sentences": [
+            "Би өлсөж байна | I am hungry",
+            "Би цангаж байна | I am thirsty",
+            "Өдрийн хоол бэлэн үү? | Is lunch ready?",
+            "Энэ хоол халуун ногоотой юу? | Is this food spicy?"
+          ]
+        },
+        {
+          "id": "everyday-items",
+          "title": "Everyday Objects",
+          "icon": "🎒",
+          "intro": "Direct objects that are specific or definite take the accusative ending -ыг or -ийг.",
+          "words": [
+            "ном | book | nom",
+            "үзэг | pen | üzeg",
+            "цаас | paper | tsaas",
+            "утас | phone | utas",
+            "түлхүүр | key | tülkhüür",
+            "цүнх | bag | tsünkh",
+            "мөнгө | money | möngö",
+            "ширээ | table / desk | shiree",
+            "сандал | chair | sandai",
+            "хаалга | door | khaalga"
+          ],
+          "sentences": [
+            "Миний утас хаана байна вэ? | Where is my phone?",
+            "Ном ширээн дээр байна | The book is on the table",
+            "Надад үзэг, цаас байна | I have a pen and paper",
+            "Түлхүүр цүнхэнд байна | The key is in the bag"
+          ]
+        },
+        {
+          "id": "shopping-basics",
+          "title": "At the Shop",
+          "icon": "🛍️",
+          "intro": "Төгрөг (Tugrik) is Mongolia's currency; ямар үнэтэй вэ? is the standard phrase to ask the price.",
+          "words": [
+            "дэлгүүр | shop / store | delgüür",
+            "үнэ | price | üne",
+            "төгрөг | tugrik (currency) | tögrög",
+            "үнэтэй | expensive | ünetei",
+            "хямд | cheap | khyamd",
+            "авах | to buy / take | avakh",
+            "өгөх | to give | ögökh",
+            "том | big | tom",
+            "жижиг | small | jijig",
+            "шинэ | new | shine"
+          ],
+          "sentences": [
+            "Энэ ямар үнэтэй вэ? | How much does this cost?",
+            "Энэ маш үнэтэй байна | This is very expensive",
+            "Би шинэ ном авмаар байна | I want to buy a new book",
+            "Жижиг цүнх байна уу? | Do you have a small bag?"
+          ]
         }
       ],
       "review": {
-        "id": "review-introductions", "title": "Unit 2 Review", "icon": "🏁",
-        "intro": "Final review! Pass this to complete the course.",
+        "id": "review-objects-food",
+        "title": "Unit 2 Review",
+        "icon": "🏁",
+        "intro": "You've completed Everyday Objects & Food. Pass this review to finish Unit 2.",
         "words": [
-          "Би | I", "Чи | you (informal)", "Та | you (formal)", "нэр | name",
-          "хэн | who", "юу | what", "энэ | this", "Сайн уу | Hello"
+          "ус | water | us",
+          "цай | tea | tsai",
+          "хоол | food / meal | khool",
+          "талх | bread | talkh",
+          "жимс | fruit | jims",
+          "амттай | delicious / tasty | amttai",
+          "ном | book | nom",
+          "утас | phone | utas",
+          "мөнгө | money | möngö",
+          "авах | to buy / take | avakh"
         ],
-        "sentences": ["Миний нэр Алекс | My name is Alex", "Таны нэр хэн бэ? | What is your name?", "Энэ юу вэ? | What is this?"]
+        "sentences": [
+          "Би цай уумаар байна | I want to drink tea",
+          "Би өлсөж байна | I am hungry",
+          "Миний утас хаана байна вэ? | Where is my phone?",
+          "Энэ ямар үнэтэй вэ? | How much does this cost?"
+        ]
+      }
+    },
+{
+      "id": "numbers-time",
+      "title": "Numbers, Time & Calendar",
+      "icon": "⏱️",
+      "lessons": [
+        {
+          "id": "numbers-1-10",
+          "title": "Numbers 1 to 10",
+          "icon": "🔢",
+          "intro": "When numbers modify a noun, those ending in -н keep it (нэгэн, гурван, дөрвөн, таван, зургаан, долоон, найман, есөн, арван), while хоёр stays unchanged.",
+          "words": [
+            "тэг | zero | teg",
+            "нэг | one | neg",
+            "хоёр | two | khoyor",
+            "гурав | three | gurav",
+            "дөрөв | four | döröv",
+            "тав | five | tav",
+            "зургаа | six | zurgaa",
+            "долоо | seven | doloo",
+            "найм | eight | naim",
+            "ес | nine | yes",
+            "арав | ten | arav"
+          ],
+          "sentences": [
+            "Надад хоёр ном байна | I have two books",
+            "Гурван аяга цай өгнө үү | Please give three cups of tea",
+            "Энд таван хүн байна | There are five people here",
+            "Нэг, хоёр, гурав, дөрөв, тав | One, two, three, four, five"
+          ]
+        },
+        {
+          "id": "larger-numbers",
+          "title": "Tens, Hundreds & Thousands",
+          "icon": "💯",
+          "intro": "Compound numbers combine simply from largest to smallest (e.g., хорин тав = twenty-five, нэг зуун тавь = one hundred fifty).",
+          "words": [
+            "хорь | twenty | khori",
+            "гуч | thirty | guch",
+            "дөч | forty | döch",
+            "тавь | fifty | tavi",
+            "жар | sixty | jar",
+            "дал | seventy | dal",
+            "ная | eighty | naya",
+            "ер | ninety | yer",
+            "зуу | hundred | zuu",
+            "мянга | thousand | myanga"
+          ],
+          "sentences": [
+            "Энэ ном таван мянган төгрөг | This book is five thousand tugriks",
+            "Миний ах гучин настай | My older brother is thirty years old",
+            "Энд зуун хүн байна | There are a hundred people here",
+            "Хорин дөрвөн цаг | Twenty-four hours"
+          ]
+        },
+        {
+          "id": "telling-time",
+          "title": "Telling Time",
+          "icon": "🕒",
+          "intro": "Attach the dative-locative suffix (-д or -т) to an hour to say 'at [hour]' (e.g., гурван цагт = at three o'clock).",
+          "words": [
+            "цаг | hour / clock / time | tsag",
+            "минут | minute | minut",
+            "секунд | second | sekund",
+            "хагас | half | khagas",
+            "өглөө | morning | öglöö",
+            "өдөр | day / daytime | ödör",
+            "орой | evening | oroi",
+            "шөнө | night | shönö",
+            "эрт | early | ert",
+            "оройтох | to be late | oroitokh"
+          ],
+          "sentences": [
+            "Одоо хэдэн цаг болж байна вэ? | What time is it now?",
+            "Одоо гурван цаг болж байна | It is three o'clock now",
+            "Маргааш өглөө эрт уулзъя | Let's meet early tomorrow morning",
+            "Хоёр цаг хагаст ирээрэй | Please come at half past two"
+          ]
+        },
+        {
+          "id": "days-relative",
+          "title": "Days & Relative Time",
+          "icon": "📅",
+          "intro": "Time expressions usually appear right after the subject or at the very start of a Mongolian sentence.",
+          "words": [
+            "өнөөдөр | today | önöödör",
+            "маргааш | tomorrow | margaash",
+            "өчигдөр | yesterday | öchigdör",
+            "нөгөөдөр | day after tomorrow | nögöödör",
+            "уржигдар | day before yesterday | urjigdar",
+            "долоо хоног | week | doloo khonog",
+            "амралтын өдөр | weekend / holiday | amraltyn ödör",
+            "өдөр бүр | every day | ödör bür",
+            "дараа | after / next | daraa",
+            "өмнө | before / ago | ömnö"
+          ],
+          "sentences": [
+            "Өнөөдөр ямар өдөр вэ? | What day is today?",
+            "Өчигдөр би завгүй байсан | Yesterday I was busy",
+            "Маргааш амралтын өдөр | Tomorrow is a day off",
+            "Би өдөр бүр монгол хэл сурдаг | I study Mongolian every day"
+          ]
+        },
+        {
+          "id": "days-of-week",
+          "title": "Days of the Week",
+          "icon": "🗓️",
+          "intro": "Mongolian names the days of the week using Sanskrit-derived planetary names (Даваа = Moon/Monday, Мягмар = Mars/Tuesday) followed by гараг.",
+          "words": [
+            "Даваа | Monday | Davaa",
+            "Мягмар | Tuesday | Myagmar",
+            "Лхагва | Wednesday | Lkhagva",
+            "Пүрэв | Thursday | Pürev",
+            "Баасан | Friday | Baasan",
+            "Бямба | Saturday | Byamba",
+            "Ням | Sunday | Nyam",
+            "гараг | day of the week | garag",
+            "завтай | free / available | zavtai",
+            "завгүй | busy | zavgüi"
+          ],
+          "sentences": [
+            "Өнөөдөр Даваа гараг | Today is Monday",
+            "Баасан гарагт чи завтай юу? | Are you free on Friday?",
+            "Бямба, Ням гарагт амарна | Rest on Saturday and Sunday",
+            "Лхагва гарагт уулзъя | Let's meet on Wednesday"
+          ]
+        },
+        {
+          "id": "months-seasons",
+          "title": "Months, Years & Seasons",
+          "icon": "🍂",
+          "intro": "Months are numbered using ordinal numbers plus сар (нэгдүгээр сар = first month / January).",
+          "words": [
+            "сар | month / moon | sar",
+            "жил | year | jil",
+            "улирал | season | uliral",
+            "хавар | spring | khavar",
+            "зун | summer | zun",
+            "намар | autumn / fall | namar",
+            "өвөл | winter | övöl",
+            "нэгдүгээр сар | January | negdügeer sar",
+            "долдугаар сар | July | doldugaar sar",
+            "арван хоёрдугаар сар | December | arvan khoyordugaar sar"
+          ],
+          "sentences": [
+            "Зун дулаахан байдаг | Summer is warm",
+            "Өвөл маш хүйтэн болдог | Winter gets very cold",
+            "Долдугаар сард Наадам болдог | Naadam takes place in July",
+            "Энэ жил хоёр мянга хорин зургаан он | This year is 2026"
+          ]
+        }
+      ],
+      "review": {
+        "id": "review-numbers-time",
+        "title": "Unit 3 Review",
+        "icon": "🏁",
+        "intro": "You've mastered Numbers, Time & Calendar. Pass this review to unlock Unit 4.",
+        "words": [
+          "нэг | one | neg",
+          "хоёр | two | khoyor",
+          "тав | five | tav",
+          "арав | ten | arav",
+          "зуу | hundred | zuu",
+          "цаг | hour / clock / time | tsag",
+          "өнөөдөр | today | önöödör",
+          "маргааш | tomorrow | margaash",
+          "Даваа | Monday | Davaa",
+          "жил | year | jil"
+        ],
+        "sentences": [
+          "Одоо хэдэн цаг болж байна вэ? | What time is it now?",
+          "Маргааш өглөө эрт уулзъя | Let's meet early tomorrow morning",
+          "Баасан гарагт чи завтай юу? | Are you free on Friday?",
+          "Би өдөр бүр монгол хэл сурдаг | I study Mongolian every day"
+        ]
+      }
+    },
+    {
+      "id": "people-family",
+      "title": "People, Family & Identity",
+      "icon": "👨‍👩‍👧‍👦",
+      "lessons": [
+        {
+          "id": "immediate-family",
+          "title": "Immediate Family",
+          "icon": "🏠",
+          "intro": "Mongolian distinguishes older vs. younger siblings: ах (older brother), эгч (older sister), and дүү (younger sibling of either gender).",
+          "words": [
+            "гэр бүл | family | ger bül",
+            "ээж | mother / mom | eej",
+            "аав | father / dad | aav",
+            "ах | older brother | akh",
+            "эгч | older sister | egch",
+            "дүү | younger sibling | düü",
+            "хүү | son / boy | khüü",
+            "охин | daughter / girl | okhin",
+            "хүүхэд | child | khüükhed",
+            "эцэг эх | parents | etseg ekh"
+          ],
+          "sentences": [
+            "Миний гэр бүл том | My family is big",
+            "Надад нэг ах, хоёр дүү байна | I have one older brother and two younger siblings",
+            "Миний ээж багш | My mother is a teacher",
+            "Тэдний хүүхдүүд сургуульд явдаг | Their children go to school"
+          ]
+        },
+        {
+          "id": "relatives-marriage",
+          "title": "Spouse & Relatives",
+          "icon": "💍",
+          "intro": "Add -тай/-тэй/-той to a family noun to express having that relation (e.g., эхнэртэй = married/with a wife, хүүхэдтэй = having children).",
+          "words": [
+            "нөхөр | husband | nökhör",
+            "эхнэр | wife | ekhner",
+            "өвөө | grandfather | övöö",
+            "эмээ | grandmother | emee",
+            "ач | grandchild (son's child) | ach",
+            "зээ | grandchild (daughter's child) | zee",
+            "авга | paternal uncle/aunt | avga",
+            "нагац | maternal uncle/aunt | nagats",
+            "хамаатан | relative | khamaatan",
+            "гэрлэсэн | married | gerlesen"
+          ],
+          "sentences": [
+            "Би гэрлэсэн | I am married",
+            "Миний эхнэр сайхан сэтгэлтэй | My wife is kind-hearted",
+            "Өвөө, эмээ хөдөө амьдардаг | Grandfather and grandmother live in the countryside",
+            "Бид олон хамаатантай | We have many relatives"
+          ]
+        },
+        {
+          "id": "age-descriptions",
+          "title": "Age & Appearance",
+          "icon": "🪞",
+          "intro": "To state age, combine the number with настай (literally 'having [N] years of age').",
+          "words": [
+            "нас | age / year of age | nas",
+            "залуу | young | zaluu",
+            "хөгшин | old (for people/animals) | khögshin",
+            "хуучин | old (for things) | khuuchin",
+            "өндөр | tall / high | öndör",
+            "намхан | short (height) | namkhan",
+            "сайхан | nice / beautiful / pleasant | saikhan",
+            "хөөрхөн | cute / pretty | khöörkhön",
+            "хүчтэй | strong | khüchtei",
+            "ухаалаг | smart / wise | ukhaalag"
+          ],
+          "sentences": [
+            "Та хэдэн настай вэ? | How old are you?",
+            "Би гучин таван настай | I am thirty-five years old",
+            "Миний ах маш өндөр | My older brother is very tall",
+            "Тэр ухаалаг хүүхэд | That is a smart child"
+          ]
+        },
+        {
+          "id": "professions",
+          "title": "Jobs & Occupations",
+          "icon": "💼",
+          "intro": "Mongolian omits a 'to be' verb in the present tense when equating two nouns (e.g., Би инженер = I am an engineer).",
+          "words": [
+            "ажил | work / job | ajil",
+            "багш | teacher | bagsh",
+            "оюутан | university student | oyuutan",
+            "сурагч | school pupil | suragch",
+            "эмч | doctor | emch",
+            "инженер | engineer | injener",
+            "жолооч | driver | jolooch",
+            "тогооч | cook / chef | togooch",
+            "худалдагч | salesperson / clerk | khudaldagch",
+            "ажилчин | worker | ajilchin"
+          ],
+          "sentences": [
+            "Та ямар ажил хийдэг вэ? | What work do you do?",
+            "Би инженер хүн | I am an engineer",
+            "Миний эгч эмнэлэгт эмч | My older sister is a doctor at the hospital",
+            "Тэр их сургуулийн оюутан | He/She is a university student"
+          ]
+        },
+        {
+          "id": "languages-nationalities",
+          "title": "Countries & Languages",
+          "icon": "🌏",
+          "intro": "Place the country or ethnic name before хэл (language) or хүн (person): Монгол хэл = Mongolian language, Америк хүн = American person.",
+          "words": [
+            "улс | country / nation | uls",
+            "хэл | language / tongue | khel",
+            "Монгол | Mongolia / Mongolian | Mongol",
+            "Америк | America / American | Amerik",
+            "Англи | England / English | Angli",
+            "Хятад | China / Chinese | Khyatad",
+            "Орос | Russia / Russian | Oros",
+            "Япон | Japan / Japanese | Yapon",
+            "Солонгос | Korea / Korean | Solongos",
+            "гадаад | foreign / abroad | gadaad"
+          ],
+          "sentences": [
+            "Та аль улсаас ирсэн бэ? | Which country are you from?",
+            "Би Америкаас ирсэн | I came from America",
+            "Та монгол хэл сайн ярьдаг юм байна | You speak Mongolian well",
+            "Би англи, монгол хэлээр ярьдаг | I speak English and Mongolian"
+          ]
+        },
+        {
+          "id": "character-traits",
+          "title": "Personality & Traits",
+          "icon": "🌟",
+          "intro": "Many personality adjectives pair a noun with -тай/-тэй/-той (with) or -гүй (without), such as сонирхолтой (interesting).",
+          "words": [
+            "сайн хүн | good person | sain khün",
+            "сонирхолтой | interesting | sonirkholtoi",
+            "уйтгартай | boring | uitgartai",
+            "хөгжилтэй | fun / cheerful | khögjiltei",
+            "тайван | calm / peaceful | taivan",
+            "яарсан | hurried / in a rush | yaarsan",
+            "эелдэг | polite / kind | eyeldeg",
+            "шударга | honest / fair | shudarga",
+            "хөдөлмөрч | hardworking | khödölmörch",
+            "дуртай | fond of / likes | durtai"
+          ],
+          "sentences": [
+            "Монгол хэл сурах маш сонирхолтой | Learning Mongolian is very interesting",
+            "Тэр үргэлж тайван байдаг | He/She is always calm",
+            "Би дуу хөгжимд дуртай | I like music",
+            "Тэд маш эелдэг хүмүүс | They are very polite people"
+          ]
+        }
+      ],
+      "review": {
+        "id": "review-people-family",
+        "title": "Unit 4 Review",
+        "icon": "🏁",
+        "intro": "You've completed People, Family & Identity. Pass this review to unlock Unit 5.",
+        "words": [
+          "гэр бүл | family | ger bül",
+          "ээж | mother / mom | eej",
+          "аав | father / dad | aav",
+          "ах | older brother | akh",
+          "дүү | younger sibling | düü",
+          "нас | age / year of age | nas",
+          "багш | teacher | bagsh",
+          "инженер | engineer | injener",
+          "хэл | language / tongue | khel",
+          "дуртай | fond of / likes | durtai"
+        ],
+        "sentences": [
+          "Та хэдэн настай вэ? | How old are you?",
+          "Та ямар ажил хийдэг вэ? | What work do you do?",
+          "Би Америкаас ирсэн | I came from America",
+          "Монгол хэл сурах маш сонирхолтой | Learning Mongolian is very interesting"
+        ]
+      }
+    },
+{
+      "id": "places-directions",
+      "title": "Places, Directions & Transit",
+      "icon": "🧭",
+      "lessons": [
+        {
+          "id": "city-places",
+          "title": "Around Town",
+          "icon": "🏙️",
+          "intro": "To say 'at/in/to [place]', attach the dative-locative suffix -д or -т (e.g., сургуульд = at/to school, хотод = in the city).",
+          "words": [
+            "хот | city | khot",
+            "газар | place / ground / land | gazar",
+            "сургууль | school | surguuli",
+            "их сургууль | university | ikh surguuli",
+            "эмнэлэг | hospital | emneleg",
+            "зочид буудал | hotel | zochid buudal",
+            "ресторан | restaurant | restoran",
+            "банк | bank | bank",
+            "шуудан | post office | shuudan",
+            "парк | park | park"
+          ],
+          "sentences": [
+            "Сургууль хаана байдаг вэ? | Where is the school?",
+            "Би хотын төвд амьдардаг | I live in the city center",
+            "Эмнэлэг маш ойрхон байна | The hospital is very close",
+            "Бид ресторанд очно | We will go to the restaurant"
+          ]
+        },
+        {
+          "id": "home-steppe",
+          "title": "Home, Ger & Countryside",
+          "icon": "🏕️",
+          "intro": "Гэр means both 'home' and 'yurt/ger'; хөдөө refers to the countryside or rural steppe outside the city.",
+          "words": [
+            "гэр | home / ger (yurt) | ger",
+            "өрөө | room | öröö",
+            "гал тогоо | kitchen | gal togoo",
+            "унтлагын өрөө | bedroom | untlagyn öröö",
+            "хөдөө | countryside / rural area | khödöö",
+            "тал | steppe / plain | tal",
+            "зам | road / street / way | zam",
+            "гудамж | street | gudamj",
+            "байшин | building / house | baishin",
+            "хашаа | yard / fence / compound | khashaa"
+          ],
+          "sentences": [
+            "Миний гэр эндээс холгүй | My home is not far from here",
+            "Тэр өрөөнд байна | He/She is in the room",
+            "Зун бид хөдөө явдаг | In summer we go to the countryside",
+            "Энэ зам хаашаа явдаг вэ? | Where does this road go?"
+          ]
+        },
+        {
+          "id": "positions",
+          "title": "Positions & Prepositions",
+          "icon": "📍",
+          "intro": "Mongolian uses postpositions after nouns—often taking the genitive/dative form—like дээр (on top of) and дотор (inside).",
+          "words": [
+            "дээр | on / above / on top of | deer",
+            "доор | under / below | door",
+            "дотор | inside / within | dotor",
+            "гадна | outside | gadna",
+            "урд | in front of / south | urd",
+            "ард | behind / north | ard",
+            "дэргэд | beside / next to | derged",
+            "хооронд | between / among | khoorond",
+            "ойр | near / close | oir",
+            "хол | far | khol"
+          ],
+          "sentences": [
+            "Муур ширээн доор байна | The cat is under the table",
+            "Цүнх хаалганы дэргэд байна | The bag is next to the door",
+            "Дэлгүүр эндээс хол уу? | Is the store far from here?",
+            "Хүн бүр дотор байна | Everyone is inside"
+          ]
+        },
+        {
+          "id": "cardinal-turns",
+          "title": "Directions & Turns",
+          "icon": "🗺️",
+          "intro": "In Mongolian geography, урд is south (facing sun/front) and хойд is north (behind/back), while зүүн is east and баруун is west.",
+          "words": [
+            "зүүн | left / east | züün",
+            "баруун | right / west | baruun",
+            "хойд | north | khoid",
+            "өмнөд | south | ömnöd",
+            "чиглэсэн | heading toward / directed | chiglesen",
+            "эргэх | to turn | ergekh",
+            "чигээрээ | straight ahead | chigeeree",
+            "зүг | direction / way | züg",
+            "байршил | location | bairshil",
+            "хаяг | address | khayag"
+          ],
+          "sentences": [
+            "Чигээрээ яваад зүүн эргээрэй | Go straight and turn left",
+            "Таны хаяг юу вэ? | What is your address?",
+            "Энэ баруун зүгт байна | This is to the west/right",
+            "Би зөв байршилд байна уу? | Am I in the right location?"
+          ]
+        },
+        {
+          "id": "transport",
+          "title": "Getting Around",
+          "icon": "🚌",
+          "intro": "Use the instrumental suffix (-аар/-ээр/-оор/-өөр) with vehicles to mean 'by [transport]' (e.g., машинаар = by car).",
+          "words": [
+            "машин | car | mashin",
+            "автобус | bus | avtobus",
+            "галт тэрэг | train | galt tereg",
+            "онгоц | airplane | ongots",
+            "морь | horse | mori",
+            "дугуй | bicycle / wheel | dugui",
+            "тасалбар | ticket | tasalbar",
+            "буудал | station / stop | buudal",
+            "жолоодох | to drive | joloodokh",
+            "унах | to ride / fall | unakh"
+          ],
+          "sentences": [
+            "Би ажилдаа машинаар явдаг | I go to work by car",
+            "Автобусны буудал хаана байна вэ? | Where is the bus stop?",
+            "Надад нэг тасалбар өгнө үү | Please give me one ticket",
+            "Тэр морь сайн унадаг | He/She rides a horse well"
+          ]
+        },
+        {
+          "id": "movement-verbs",
+          "title": "Motion Verbs",
+          "icon": "🚶",
+          "intro": "Явах means 'to go/travel', ирэх means 'to come', очих means 'to go to a specific place', орох means 'to enter', and гарах means 'to exit'.",
+          "words": [
+            "явах | to go / travel | yavakh",
+            "ирэх | to come | irekh",
+            "очих | to go (to a destination) | ochikh",
+            "орох | to enter / go in | orokh",
+            "гарах | to go out / exit | garakh",
+            "буцах | to return / go back | butsakh",
+            "хүрэх | to arrive / reach | khürekh",
+            "алхах | to walk | alkhakh",
+            "гүйх | to run | güikh",
+            "хүлээх | to wait | khüleeekh"
+          ],
+          "sentences": [
+            "Би одоо явж байна | I am going now",
+            "Та хэзээ ирэх вэ? | When will you come?",
+            "Бид гэртээ буцъя | Let's go back home",
+            "Түр хүлээгээрэй, би оръё | Please wait a moment, I'll come in"
+          ]
+        }
+      ],
+      "review": {
+        "id": "review-places-directions",
+        "title": "Unit 5 Review",
+        "icon": "🏁",
+        "intro": "You've completed Places, Directions & Transit. Pass this review to unlock Unit 6.",
+        "words": [
+          "хот | city | khot",
+          "сургууль | school | surguuli",
+          "гэр | home / ger (yurt) | ger",
+          "дээр | on / above / on top of | deer",
+          "зүүн | left / east | züün",
+          "баруун | right / west | baruun",
+          "машин | car | mashin",
+          "явах | to go / travel | yavakh",
+          "ирэх | to come | irekh",
+          "буцах | to return / go back | butsakh"
+        ],
+        "sentences": [
+          "Сургууль хаана байдаг вэ? | Where is the school?",
+          "Чигээрээ яваад зүүн эргээрэй | Go straight and turn left",
+          "Би ажилдаа машинаар явдаг | I go to work by car",
+          "Та хэзээ ирэх вэ? | When will you come?"
+        ]
+      }
+    },
+    {
+      "id": "core-verbs",
+      "title": "Core Verbs & Actions",
+      "icon": "⚡",
+      "lessons": [
+        {
+          "id": "doing-making",
+          "title": "Doing, Making & Using",
+          "icon": "🛠️",
+          "intro": "Хийх ('to do/make') pairs with many nouns to form everyday action phrases, like ажил хийх (to work) or хоол хийх (to cook).",
+          "words": [
+            "хийх | to do / to make | khiikh",
+            "ажиллах | to work | ajillakh",
+            "хэрэглэх | to use | kheregleh",
+            "барьж авах | to hold / catch | barj avakh",
+            "тавих | to put / place | tavikh",
+            "нээх | to open | neekh",
+            "хаах | to close / shut | khaakh",
+            "засах | to fix / repair / correct | zasakh",
+            "бэлдэх | to prepare | beldekh",
+            "эхлэх | to start / begin | ekhlekh"
+          ],
+          "sentences": [
+            "Та юу хийж байна вэ? | What are you doing?",
+            "Би өнөөдөр гэртээ ажиллана | Today I will work from home",
+            "Хаалга нээгээрэй, гадаа халуун байна | Please open the door, it's hot outside",
+            "Бид одоо эхэлцгээе | Let's start now"
+          ]
+        },
+        {
+          "id": "seeing-hearing-speaking",
+          "title": "Perception & Speech",
+          "icon": "🗣️",
+          "intro": "Харах ('to see/look') and сонсох ('to hear/listen') take specific objects in the accusative (-ыг/-ийг).",
+          "words": [
+            "харах | to see / look | kharakh",
+            "үзэх | to watch / look at / see | üzekh",
+            "сонсох | to hear / listen | sonsokh",
+            "хэлэх | to say / tell | khelexh",
+            "ярих | to speak / talk | yarikh",
+            "асуух | to ask | asuukh",
+            "хариулах | to answer / reply | khariulakh",
+            "дуудах | to call / sing | duudakh",
+            "уйлах | to cry | uilakh",
+            "инээх | to laugh / smile | ineekh"
+          ],
+          "sentences": [
+            "Та юу харж байна вэ? | What do you see?",
+            "Намайг сайн сонсоорой | Listen to me carefully",
+            "Би нэг асуулт асууж болох уу? | May I ask one question?",
+            "Тэр монголоор хурдан ярьдаг | He/She speaks Mongolian fast"
+          ]
+        },
+        {
+          "id": "thinking-learning",
+          "title": "Thinking, Knowing & Learning",
+          "icon": "🧠",
+          "intro": "Сурах ('to learn/study') and мэдэх ('to know') are essential for language practice; use -даг/-дэг for habitual actions.",
+          "words": [
+            "мэдэх | to know | medekh",
+            "бодох | to think | bodokh",
+            "ойлгох | to understand | oilgokh",
+            "сурах | to learn / study | surakh",
+            "судлах | to research / study deeply | sudlakh",
+            "заах | to teach / show / point | zaakh",
+            "унших | to read | unshikh",
+            "бичих | to write | bichikh",
+            "санах | to remember / miss | sanakh",
+            "мартах | to forget | martakh"
+          ],
+          "sentences": [
+            "Би үүнийг сайн ойлгож байна | I understand this well",
+            "Та ямар бодолтой байна вэ? | What do you think?",
+            "Би шинэ үг бичиж байна | I am writing a new word",
+            "Уучлаарай, би мартчихжээ | Sorry, I forgot"
+          ]
+        },
+        {
+          "id": "giving-taking-helping",
+          "title": "Giving, Taking & Helping",
+          "icon": "🤲",
+          "intro": "Өгөх ('to give') takes the recipient in the dative (-д/-т), while авах ('to take/buy') often pairs with auxiliary verbs like авчрах (to bring).",
+          "words": [
+            "авах | to take / get / buy | avakh",
+            "өгөх | to give | ögökh",
+            "авчрах | to bring | avchrakh",
+            "аваачих | to take away / deliver | avaachikh",
+            "туслах | to help | tuslakh",
+            "хуваалцах | to share | khuvaaltsakh",
+            "олох | to find / earn | olokh",
+            "алдах | to lose | aldakh",
+            "хадгалах | to save / keep | khadgalakh",
+            "илгээх | to send | ilgeekh"
+          ],
+          "sentences": [
+            "Чи надад тусалж чадах уу? | Can you help me?",
+            "Би номоо чамд өгье | I'll give my book to you",
+            "Түлхүүрээ авчраарай | Please bring your key",
+            "Бид цагаа хуваалцана | We will share our time"
+          ]
+        },
+        {
+          "id": "wanting-needing-ability",
+          "title": "Wanting, Needing & Ability",
+          "icon": "🎯",
+          "intro": "Чадах ('can/be able to') and хэрэгтэй ('needed/necessary') let you express capability and necessity cleanly.",
+          "words": [
+            "хүсэх | to wish / desire | khüsekhh",
+            "хэрэгтэй | needed / necessary | kheregtee",
+            "чадах | to be able to / can | chadakh",
+            "чадахгүй | cannot / unable | chadakhgüi",
+            "оролдох | to try / attempt | oroldokh",
+            "дуусгах | to finish / complete | duusgakh",
+            "үлдэх | to remain / stay | üldekh",
+            "солих | to change / exchange | solikh",
+            "сонгох | to choose / select | songokh",
+            "хүлээн авах | to accept / receive | khüleen avakh"
+          ],
+          "sentences": [
+            "Надад ус хэрэгтэй байна | I need water",
+            "Би монголоор ярьж чадна | I can speak in Mongolian",
+            "Би маргааш дуусгана | I will finish tomorrow",
+            "Аль нэгийг сонгох вэ? | Which one will you choose?"
+          ]
+        },
+        {
+          "id": "daily-routines",
+          "title": "Daily Routines & Rest",
+          "icon": "🛌",
+          "intro": "Combine morning, work, and evening verbs with time words from Unit 3 to build natural daily-routine sentences.",
+          "words": [
+            "сэрэх | to wake up | serekh",
+            "босох | to get up / stand up | bosokh",
+            "унтах | to sleep | untakh",
+            "амрах | to rest / relax | amrakh",
+            "угаах | to wash | ugaakh",
+            "хувцаслах | to get dressed | khuvtsaslakh",
+            "тоглох | to play | toglokh",
+            "суух | to sit / live | suukh",
+            "зогсох | to stand / stop | zogsokh",
+            "дуусах | to end / run out | duusakh"
+          ],
+          "sentences": [
+            "Би өглөө долоон цагт сэрдэг | I wake up at seven in the morning",
+            "Орой арван нэгэн цагт унтдаг | I sleep at eleven in the evening",
+            "Хүүхдүүд гадаа тоглож байна | The children are playing outside",
+            "Одоо жаахан амаръя | Let's rest a little now"
+          ]
+        }
+      ],
+      "review": {
+        "id": "review-core-verbs",
+        "title": "Unit 6 Review",
+        "icon": "🏁",
+        "intro": "You've completed Core Verbs & Actions. Pass this review to unlock Unit 7.",
+        "words": [
+          "хийх | to do / to make | khiikh",
+          "ажиллах | to work | ajillakh",
+          "харах | to see / look | kharakh",
+          "хэлэх | to say / tell | khelexh",
+          "мэдэх | to know | medekh",
+          "сурах | to learn / study | surakh",
+          "туслах | to help | tuslakh",
+          "чадах | to be able to / can | chadakh",
+          "сэрэх | to wake up | serekh",
+          "унтах | to sleep | untakh"
+        ],
+        "sentences": [
+          "Та юу хийж байна вэ? | What are you doing?",
+          "Би үүнийг сайн ойлгож байна | I understand this well",
+          "Чи надад тусалж чадах уу? | Can you help me?",
+          "Би өглөө долоон цагт сэрдэг | I wake up at seven in the morning"
+        ]
+      }
+    },
+{
+      "id": "grammar-suffixes",
+      "title": "Grammar & Suffixes in Action",
+      "icon": "🧩",
+      "lessons": [
+        {
+          "id": "vowel-harmony-plurals",
+          "title": "Vowel Harmony & Plurals",
+          "icon": "🔄",
+          "intro": "Mongolian vowels divide into back (а, о, у) and front (э, ө, ү), with и as neutral. Suffixes match the word's vowel group—for example, plurals use -ууд for back vowels and -үүд for front vowels.",
+          "words": [
+            "номууд | books | nomuud",
+            "өдрүүд | days | ödrüüd",
+            "хүүхдүүд | children | khüükhdüüd",
+            "найзууд | friends | naizuud",
+            "багш нар | teachers | bagsh nar",
+            "оюутнууд | university students | oyuutnuud",
+            "үгс | words | ügs",
+            "хотууд | cities | khotuud",
+            "олон | many / a lot | olon",
+            "цөөхөн | few / not many | tsöökhön"
+          ],
+          "sentences": [
+            "Ширээн дээр олон номууд байна | There are many books on the table",
+            "Миний найзууд энд ирсэн | My friends came here",
+            "Багш нар сургуульд байна | The teachers are at school",
+            "Би шинэ үгс сурч байна | I am learning new words"
+          ]
+        },
+        {
+          "id": "genitive-possession",
+          "title": "Possession & Genitive Case",
+          "icon": "🏷️",
+          "intro": "To show 'of' or ownership, attach -ын/-ийн (after consonants) or -ны/-ний (after vowels/н) to the owner noun.",
+          "words": [
+            "монголын | Mongolia's / Mongolian | mongolyn",
+            "хотын | city's / of the city | khotyn",
+            "гэрийн | home's / of the house | geriin",
+            "сургуулийн | school's / of the school | surguuliin",
+            "аавын | father's | aavyn",
+            "ээжийн | mother's | eejiin",
+            "найзын | friend's | naizyn",
+            "хүний | person's / human | khünii",
+            "өдрийн | day's / daily | ödriin",
+            "цагийн | hour's / time's | tsagiin"
+          ],
+          "sentences": [
+            "Энэ бол аавын машин | This is father's car",
+            "Хотын төв маш хөл хөдөлгөөнтэй | The city center is very busy",
+            "Сургуулийн хаалга нээлттэй байна | The school door is open",
+            "Монголын түүх маш баялаг | Mongolia's history is very rich"
+          ]
+        },
+        {
+          "id": "accusative-objects",
+          "title": "Direct Objects (Accusative)",
+          "icon": "🎯",
+          "intro": "When a direct object is specific or definite, attach -ыг (back vowels), -ийг (front vowels), or -г (after long vowels/diphthongs).",
+          "words": [
+            "номыг | the book (obj.) | nomyg",
+            "цайг | the tea (obj.) | tsaig",
+            "хоолыг | the food (obj.) | khoolyg",
+            "утсыг | the phone (obj.) | utasyg",
+            "замыг | the road (obj.) | zamyg",
+            "үгийг | the word (obj.) | ügiig",
+            "гэрийг | the house (obj.) | geriig",
+            "намайг | me (obj.) | namaig",
+            "чамайг | you (informal, obj.) | chamaig",
+            "түүнийг | him / her (obj.) | tüüniig"
+          ],
+          "sentences": [
+            "Би энэ номыг уншсан | I read this book",
+            "Чи түүнийг таних уу? | Do you know him/her?",
+            "Намайг Болд гэдэг | People call me Bold (My name is Bold)",
+            "Хоолыг халуун дээр нь идээрэй | Eat the food while it is hot"
+          ]
+        },
+        {
+          "id": "ablative-instrumental",
+          "title": "From & With (-аас / -аар)",
+          "icon": "↔️",
+          "intro": "The ablative (-аас/-ээс/-оос/-өөс) means 'from' or 'than' in comparisons; the instrumental (-аар/-ээр/-оор/-өөр) means 'by means of' or 'in [language]'.",
+          "words": [
+            "эндээс | from here | endees",
+            "тэндээс | from there | tendees",
+            "гэрээс | from home | gerees",
+            "монголоор | in Mongolian | mongoloor",
+            "англиар | in English | angliar",
+            "утсаар | by phone | utsaar",
+            "гараар | by hand | garaar",
+            "илүү | more / better | ilüü",
+            "бага | less / small | baga",
+            "адилхан | same / alike | adilkhan"
+          ],
+          "sentences": [
+            "Би гэрээсээ өглөө найман цагт гардаг | I leave home at eight in the morning",
+            "Та монголоор ярьж чадах уу? | Can you speak in Mongolian?",
+            "Өнөөдөр өчигдрөөс илүү дулаахан | Today is warmer than yesterday",
+            "Бид утсаар ярьсан | We talked by phone"
+          ]
+        },
+        {
+          "id": "comitative-reflexive",
+          "title": "Together & One's Own",
+          "icon": "🫶",
+          "intro": "Attach -тай/-тэй/-той for 'with/having' and the reflexive suffix (-аа/-ээ/-оо/-өө) to mean 'one's own' (e.g., гэрээ = one's own home).",
+          "words": [
+            "хамт | together | khamt",
+            "найзтай | with a friend | naiztai",
+            "сүүтэй | with milk | süütei",
+            "чихэртэй | with sugar | chikhertei",
+            "завтай | having free time | zavtai",
+            "гэрээ | one's own home | geree",
+            "номоо | one's own book | nomoo",
+            "ажлаа | one's own work | ajlaa",
+            "нэрээ | one's own name | neree",
+            "гараа | one's own hand | garaa"
+          ],
+          "sentences": [
+            "Би найзтайгаа хамт явна | I will go together with my friend",
+            "Би ажлаа дуусгасан | I finished my work",
+            "Гараа сайн угаагаарай | Wash your hands well",
+            "Сүүтэй цай уух уу? | Will you drink milk tea?"
+          ]
+        },
+        {
+          "id": "verb-tenses",
+          "title": "Past, Present & Future",
+          "icon": "⏳",
+          "intro": "Core verb endings: -ж байна (happening now), -даг/-дэг (habitual/general), -сан/-сэн (completed past), and -на/-нэ (future/general).",
+          "words": [
+            "явж байна | is going | yavj baina",
+            "явдаг | goes (habitually) | yavdag",
+            "явсан | went | yavsan",
+            "явна | will go | yavna",
+            "хийж байна | is doing | khiij baina",
+            "хийдэг | does (habitually) | khiideg",
+            "хийсэн | did / made | khiisen",
+            "хийнэ | will do / make | khiine",
+            "ирсэн | came | irsen",
+            "ирнэ | will come | irne"
+          ],
+          "sentences": [
+            "Би өчигдөр дэлгүүр явсан | I went to the store yesterday",
+            "Би маргааш ажилдаа явна | I will go to work tomorrow",
+            "Тэр одоо хоол хийж байна | He/She is cooking now",
+            "Би өглөө бүр кофе уудаг | I drink coffee every morning"
+          ]
+        }
+      ],
+      "review": {
+        "id": "review-grammar-suffixes",
+        "title": "Unit 7 Review",
+        "icon": "🏁",
+        "intro": "You've mastered Grammar & Suffixes in Action. Pass this review to unlock Unit 8.",
+        "words": [
+          "номууд | books | nomuud",
+          "хотын | city's / of the city | khotyn",
+          "номыг | the book (obj.) | nomyg",
+          "монголоор | in Mongolian | mongoloor",
+          "эндээс | from here | endees",
+          "хамт | together | khamt",
+          "ажлаа | one's own work | ajlaa",
+          "явсан | went | yavsan",
+          "явна | will go | yavna",
+          "хийдэг | does (habitually) | khiideg"
+        ],
+        "sentences": [
+          "Энэ бол аавын машин | This is father's car",
+          "Би энэ номыг уншсан | I read this book",
+          "Өнөөдөр өчигдрөөс илүү дулаахан | Today is warmer than yesterday",
+          "Би ажлаа дуусгасан | I finished my work"
+        ]
+      }
+    },
+    {
+      "id": "nature-weather",
+      "title": "Nature, Weather & Environment",
+      "icon": "⛰️",
+      "lessons": [
+        {
+          "id": "weather-conditions",
+          "title": "Weather & Temperature",
+          "icon": "🌤️",
+          "intro": "Mongolia is famous for clear blue skies (хөх тэнгэр) and big temperature swings. Use байна for current weather and орж байна for falling rain or snow.",
+          "words": [
+            "цаг агаар | weather | tsag agaar",
+            "нар | sun | nar",
+            "бороо | rain | boroo",
+            "цас | snow | tsas",
+            "салхи | wind | salkhi",
+            "үүл | cloud | üül",
+            "тэнгэр | sky / heaven | tenger",
+            "дулаахан | warm | dulaakhan",
+            "сэрүүхэн | cool / chilly | serüükhen",
+            "хүйтэн | cold | khüiten"
+          ],
+          "sentences": [
+            "Өнөөдөр цаг агаар ямар байна вэ? | How is the weather today?",
+            "Гадаа бороо орж байна | It is raining outside",
+            "Өвөл их цас ордог | A lot of snow falls in winter",
+            "Өнөөдөр нартай, дулаахан байна | Today is sunny and warm"
+          ]
+        },
+        {
+          "id": "landscapes",
+          "title": "Landscapes & Geography",
+          "icon": "🏔️",
+          "intro": "Geographical names often combine a descriptive adjective with a terrain noun, like Алтайн уулс (Altai Mountains) or Говь (Gobi Desert).",
+          "words": [
+            "уул | mountain | uul",
+            "гол | river | gol",
+            "нуур | lake | nuur",
+            "ой | forest / woods | oi",
+            "мод | tree / wood | mod",
+            "говь | desert / semi-desert | govi",
+            "чулуу | stone / rock | chuluu",
+            "элс | sand | els",
+            "өвс | grass | övs",
+            "цэцэг | flower | tsetseg"
+          ],
+          "sentences": [
+            "Монголд өндөр уулс олон бий | There are many high mountains in Mongolia",
+            "Бид нуурын эрэг дээр амарсан | We rested on the shore of the lake",
+            "Ойд олон мод байдаг | There are many trees in the forest",
+            "Говьд элс, чулуу ихтэй | The Gobi has a lot of sand and rocks"
+          ]
+        },
+        {
+          "id": "animals-livestock",
+          "title": "Animals & Five Snouts",
+          "icon": "🐎",
+          "intro": "Traditional Mongolian herding centers on the 'five snouts' (таван хошуу мал): horse, cow, camel, sheep, and goat.",
+          "words": [
+            "амьтан | animal | amitan",
+            "мал | livestock | mal",
+            "үхэр | cow / cattle | ükher",
+            "хонь | sheep | khoni",
+            "ямаа | goat | yamaa",
+            "тэмээ | camel | temee",
+            "нохой | dog | nokhoi",
+            "муур | cat | muur",
+            "шувуу | bird | shuvuu",
+            "загас | fish | zagas"
+          ],
+          "sentences": [
+            "Танайх нохой, мууртай юу? | Does your family have a dog or cat?",
+            "Хөдөө олон хонь, ямаа бэлчиж байна | Many sheep and goats are grazing in the countryside",
+            "Тэмээ говьд амьдардаг | Camels live in the Gobi",
+            "Өглөө шувууд сайхан жиргэдэг | Birds chirp nicely in the morning"
+          ]
+        },
+        {
+          "id": "colors",
+          "title": "Colors",
+          "icon": "🎨",
+          "intro": "Color adjectives come directly before the noun they describe (e.g., цагаан цас = white snow, хөх тэнгэр = blue sky).",
+          "words": [
+            "өнгө | color | öngö",
+            "цагаан | white | tsagaan",
+            "хар | black | khar",
+            "улаан | red | ulaan",
+            "хөх | blue (deep/sky) | khökh",
+            "цэнхэр | light blue | tsenkher",
+            "ногоон | green | nogoon",
+            "шар | yellow | shar",
+            "бор | brown | bor",
+            "саарал | gray | saaral"
+          ],
+          "sentences": [
+            "Та ямар өнгөнд дуртай вэ? | What color do you like?",
+            "Би хөх өнгөнд дуртай | I like the color blue",
+            "Цагаан сар бол Монголын баяр | Tsagaan Sar (White Moon) is a Mongolian holiday",
+            "Зун тал нутаг ногоон болдог | In summer the steppe turns green"
+          ]
+        },
+        {
+          "id": "earth-sky",
+          "title": "Earth, Sky & Elements",
+          "icon": "🌌",
+          "intro": "Notice how сар means both 'moon' and 'month', while од means 'star' and дэлхий means 'earth/world'.",
+          "words": [
+            "дэлхий | earth / world | delkhii",
+            "байгаль | nature | baigali",
+            "агаар | air | agaar",
+            "гал | fire | gal",
+            "шороо | soil / dirt / dust | shoroo",
+            "од | star | od",
+            "сүүдэр | shadow / shade | süüder",
+            "гэрэл | light | gerel",
+            "харанхуй | dark / darkness | kharankhui",
+            "цэвэр | clean / fresh | tsever"
+          ],
+          "sentences": [
+            "Шөнө тэнгэрт олон од харагддаг | Many stars are visible in the sky at night",
+            "Хөдөөний агаар маш цэвэрхэн | The countryside air is very clean",
+            "Бид байгаль орчноо хамгаалах хэрэгтэй | We need to protect our environment",
+            "Өрөөнд гэрэл асаагаарай | Please turn on the light in the room"
+          ]
+        },
+        {
+          "id": "outdoors-travel",
+          "title": "Outdoors & Exploration",
+          "icon": "⛺",
+          "intro": "Аялах ('to travel') and зугаалах ('to go for an outing/stroll') are common verbs for weekend and summer plans.",
+          "words": [
+            "аялал | trip / travel / journey | ayalal",
+            "аялах | to travel | ayalakh",
+            "зугаалах | to stroll / go on an outing | zugaalakh",
+            "майхан | tent | maikhan",
+            "үүргэвч | backpack | üürgevch",
+            "газрын зураг | map | gazryn zurag",
+            "зураг авах | to take a photo | zurag avakh",
+            "сайхан байгаль | beautiful nature | saikhan baigali",
+            "аюулгүй | safe | ayuulgüi",
+            "бэлэн | ready | belen"
+          ],
+          "sentences": [
+            "Би Монголоор аялахыг хүсэж байна | I want to travel around Mongolia",
+            "Бид ууланд алхаж зугаалсан | We hiked and strolled in the mountains",
+            "Энд зураг авч болох уу? | May I take a photo here?",
+            "Аялалд бүх зүйл бэлэн үү? | Is everything ready for the trip?"
+          ]
+        }
+      ],
+      "review": {
+        "id": "review-nature-weather",
+        "title": "Unit 8 Review",
+        "icon": "🏁",
+        "intro": "You've completed Nature, Weather & Environment. Pass this review to unlock Unit 9.",
+        "words": [
+          "цаг агаар | weather | tsag agaar",
+          "бороо | rain | boroo",
+          "цас | snow | tsas",
+          "уул | mountain | uul",
+          "гол | river | gol",
+          "морь | horse | mori",
+          "цагаан | white | tsagaan",
+          "хөх | blue (deep/sky) | khökh",
+          "байгаль | nature | baigali",
+          "аялал | trip / travel / journey | ayalal"
+        ],
+        "sentences": [
+          "Өнөөдөр цаг агаар ямар байна вэ? | How is the weather today?",
+          "Гадаа бороо орж байна | It is raining outside",
+          "Хөдөөний агаар маш цэвэрхэн | The countryside air is very clean",
+          "Би Монголоор аялахыг хүсэж байна | I want to travel around Mongolia"
+        ]
+      }
+    },
+{
+      "id": "routines-health-feelings",
+      "title": "Daily Routines, Health & Feelings",
+      "icon": "🩺",
+      "lessons": [
+        {
+          "id": "body-basics",
+          "title": "Body & Senses",
+          "icon": "🧍",
+          "intro": "Body nouns pair easily with possessives and pain/comfort expressions, such as толгой өвдөх (to have a headache).",
+          "words": [
+            "бие | body | bie",
+            "толгой | head | tolgoi",
+            "нүд | eye | nüd",
+            "чих | ear | chikh",
+            "хамар | nose | khamar",
+            "ам | mouth | am",
+            "гар | hand / arm | gar",
+            "хөл | foot / leg | khöl",
+            "зүрх | heart | zürkh",
+            "нуруу | back | nuruu"
+          ],
+          "sentences": [
+            "Миний толгой өвдөж байна | My head hurts",
+            "Гараа угаагаарай | Please wash your hands",
+            "Тэр цэнхэр нүдтэй | He/She has blue eyes",
+            "Миний хөл ядарч байна | My legs/feet are tired"
+          ]
+        },
+        {
+          "id": "health-wellness",
+          "title": "Health & Feeling Well",
+          "icon": "💊",
+          "intro": "Эрүүл (healthy) and өвдөх (to hurt / fall ill) are key words for everyday check-ins and wellness.",
+          "words": [
+            "эрүүл | healthy | erüül",
+            "эрүүл мэнд | health | erüül mend",
+            "өвдөх | to hurt / get sick | övdökh",
+            "өвчин | illness / pain | övchin",
+            "эм | medicine | em",
+            "эмчлэх | to treat / cure | emchlekh",
+            "ядрах | to get tired | yadrakh",
+            "ядарсан | tired | yadarsan",
+            "хүч | strength / energy | khüch",
+            "эмнэлгийн | medical | emnelgiin"
+          ],
+          "sentences": [
+            "Та эрүүл саруул байна уу? | Are you healthy and well?",
+            "Би өнөөдөр жаахан ядарсан байна | I am a little tired today",
+            "Энэ эмийг уугаарай | Please take this medicine",
+            "Эрүүл мэнд хамгийн чухал | Health is most important"
+          ]
+        },
+        {
+          "id": "emotions",
+          "title": "Emotions & Moods",
+          "icon": "😊",
+          "intro": "Emotional states often use байна ('is/feels') or болж байна ('is becoming'), plus words like сэтгэл (feeling/spirit).",
+          "words": [
+            "сэтгэл | feeling / mind / mood | setgel",
+            "баярлах | to be happy / rejoice | bayarlakh",
+            "баяртай | glad / happy | bayartai",
+            "гунигтай | sad | gunigtai",
+            "уурлах | to get angry | uurlakh",
+            "ууртай | angry | uurtai",
+            "айх | to be afraid / scared | aikh",
+            "санаа зовох | to worry | sanaa zovokh",
+            "гайхах | to be surprised | gaikhakh",
+            "сэтгэл хангалуун | satisfied / content | setgel khangaluun"
+          ],
+          "sentences": [
+            "Би тантай уулзсандаа маш баяртай байна | I am very happy to meet you",
+            "Битгий санаа зовоорой | Don't worry",
+            "Тэр яагаад ууртай байна вэ? | Why is he/she angry?",
+            "Би маш их гайхсан | I was very surprised"
+          ]
+        },
+        {
+          "id": "home-habits",
+          "title": "Home Habits & Chores",
+          "icon": "🧹",
+          "intro": "Imperative polite requests commonly end in -аарай/-ээрэй/-оорой/-өөрэй (e.g., цэвэрлээрэй = please clean).",
+          "words": [
+            "цэвэрлэх | to clean | tseverlekh",
+            "угаах | to wash / do laundry | ugaakh",
+            "услах | to water (plants) | uslakh",
+            "засварлах | to repair / maintain | zasvarlakh",
+            "асаах | to turn on / light | asaakh",
+            "унтраах | to turn off / extinguish | untraakh",
+            "түгжих | to lock | tügjikh",
+            "хураах | to pack / tidy up | khuraakh",
+            "дадал | habit | dadal",
+            "хэвшил | routine / custom | khevshil"
+          ],
+          "sentences": [
+            "Өрөөгөө цэвэрлээрэй | Please clean your room",
+            "Гэрлээ унтраагаарай | Please turn off the light",
+            "Би орой бүр уншдаг зуршилтай | I have a habit of reading every evening",
+            "Хаалгаа түгжихээ мартуузай | Don't forget to lock the door"
+          ]
+        },
+        {
+          "id": "focus-practice",
+          "title": "Focus & Daily Practice",
+          "icon": "🎧",
+          "intro": "Use бага зэрэг or жаахан ('a little') when talking about short practice sessions and steady skill-building.",
+          "words": [
+            "дадлага | practice / exercise | dadlaga",
+            "хичээл | lesson / class | khicheel",
+            "анхаарал | attention / focus | ankhaaral",
+            "зорилго | goal / aim | zorilgo",
+            "алхам | step | alkham",
+            "ахиц | progress | akhits",
+            "тууштай | persistent / consistent | tuushtai",
+            "жаахан | a little bit | jaakhan",
+            "байнга | constantly / regularly | bainga",
+            "ховор | rare / seldom | khovor"
+          ],
+          "sentences": [
+            "Би өдөр бүр жаахан дадлага хийдэг | I practice a little bit every day",
+            "Тууштай байх нь чухал | Being consistent is important",
+            "Бид шинэ хичээл эхэлж байна | We are starting a new lesson",
+            "Миний ахиц сайн байна | My progress is good"
+          ]
+        },
+        {
+          "id": "safety-emergencies",
+          "title": "Help, Safety & Urgency",
+          "icon": "🚨",
+          "intro": "Short, clear nouns and verbs like яаралтай (urgent) and аюул (danger) are vital in unexpected situations.",
+          "words": [
+            "тусламж | help / assistance | tuslamj",
+            "яаралтай | urgent / emergency | yaaraltai",
+            "аюул | danger | ayul",
+            "анхаар | pay attention / watch out | ankhaar",
+            "болгоомжтой | careful / cautious | bolgoomjtoi",
+            "хүнд | heavy / serious / severe | khünd",
+            "хөнгөн | light / mild | khöngön",
+            "зөв | right / correct | zöv",
+            "буруу | wrong / incorrect | buruu",
+            "асуудал | problem / issue | asuudal"
+          ],
+          "sentences": [
+            "Болгоомжтой яваарай | Travel/Go carefully",
+            "Энэ зөв үү, буруу юу? | Is this right or wrong?",
+            "Ямар нэг асуудал байна уу? | Is there any problem?",
+            "Яаралтай тусламж хэрэгтэй | Urgent help is needed"
+          ]
+        }
+      ],
+      "review": {
+        "id": "review-routines-health-feelings",
+        "title": "Unit 9 Review",
+        "icon": "🏁",
+        "intro": "You've completed Daily Routines, Health & Feelings. Pass this review to unlock the final unit.",
+        "words": [
+          "толгой | head | tolgoi",
+          "гар | hand / arm | gar",
+          "эрүүл | healthy | erüül",
+          "ядарсан | tired | yadarsan",
+          "сэтгэл | feeling / mind / mood | setgel",
+          "баяртай | glad / happy | bayartai",
+          "дадлага | practice / exercise | dadlaga",
+          "хичээл | lesson / class | khicheel",
+          "зөв | right / correct | zöv",
+          "асуудал | problem / issue | asuudal"
+        ],
+        "sentences": [
+          "Миний толгой өвдөж байна | My head hurts",
+          "Би тантай уулзсандаа маш баяртай байна | I am very happy to meet you",
+          "Болгоомжтой яваарай | Travel/Go carefully",
+          "Би өдөр бүр жаахан дадлага хийдэг | I practice a little bit every day"
+        ]
+      }
+    },
+    {
+      "id": "society-work-connectors",
+      "title": "Society, Work & Conversational Connectors",
+      "icon": "🌐",
+      "lessons": [
+        {
+          "id": "work-projects",
+          "title": "Work, Teams & Projects",
+          "icon": "📊",
+          "intro": "Workplace nouns like төсөл (project), баг (team), and санаа (idea) pair with хийх, хуваалцах, and дуусгах.",
+          "words": [
+            "төсөл | project | tösel",
+            "баг | team / group | bag",
+            "санаа | idea / thought | sanaa",
+            "шийдвэр | decision | shiidver",
+            "хурал | meeting | khural",
+            "цаг хугацаа | time / schedule | tsag khugatsaa",
+            "үр дүн | result / outcome | ür dün",
+            "зохион байгуулах | to organize | zokhion baiguulakh",
+            "хамтран ажиллах | to collaborate | khamtran ajillakh",
+            "хөгжүүлэх | to develop / build | khögjüülekh"
+          ],
+          "sentences": [
+            "Бид шинэ төсөл дээр ажиллаж байна | We are working on a new project",
+            "Энэ маш сайн санаа байна | That is a very good idea",
+            "Хурал хэдэн цагт эхлэх вэ? | What time will the meeting start?",
+            "Багийн ажил чухал | Teamwork is important"
+          ]
+        },
+        {
+          "id": "tech-information",
+          "title": "Information, Media & Tech",
+          "icon": "💻",
+          "intro": "Modern Mongolian blends native terms (мэдээлэл = information, зураг = picture/image) with international loanwords.",
+          "words": [
+            "мэдээлэл | information / news | medeelel",
+            "мэдээ | news / message | medee",
+            "зураг | picture / photo / drawing | zurag",
+            "бичлэг | recording / video | bichleg",
+            "сайт | website / site | sait",
+            "програм | program / software | program",
+            "холбоос | link / connection | kholboos",
+            "шалгах | to check / test | shalgakh",
+            "хадгалах | to save / store | khadgalakh",
+            "хуваалцах | to share | khuvaaltsakh"
+          ],
+          "sentences": [
+            "Би шинэ мэдээлэл шалгаж байна | I am checking new information",
+            "Энэ зургийг хадгалсан уу? | Did you save this picture?",
+            "Холбоосыг над руу илгээгээрэй | Please send the link to me",
+            "Програм сайн ажиллаж байна | The program is working well"
+          ]
+        },
+        {
+          "id": "culture-tradition",
+          "title": "Culture, Arts & Tradition",
+          "icon": "🎶",
+          "intro": "Cultural vocabulary spans music (хөгжим), song (дуу), history (түүх), and tradition (уламжлал).",
+          "words": [
+            "соёл | culture | soyol",
+            "уламжлал | tradition | ulamjlal",
+            "түүх | history / story | tüükh",
+            "хөгжим | music / instrument | khögjim",
+            "дуу | song / voice | duu",
+            "дуулах | to sing | duulakh",
+            "урлаг | art | urlag",
+            "баяр | holiday / celebration | bayar",
+            "бэлэг | gift / present | beleg",
+            "зочин | guest / visitor | zochin"
+          ],
+          "sentences": [
+            "Монголын уламжлалт хөгжим өвөрмөц | Traditional Mongolian music is unique",
+            "Бидний зочин өнөөдөр ирнэ | Our guest will arrive today",
+            "Энэ сайхан бэлэг байна | This is a nice gift",
+            "Түүх унших надад таалагддаг | I like reading history"
+          ]
+        },
+        {
+          "id": "cause-reason-connectors",
+          "title": "Because, Therefore & Contrast",
+          "icon": "🔀",
+          "intro": "Mongolian often places cause clauses before result clauses using тул ('because/so'), учир ('reason/because'), or гэхдээ ('however/but').",
+          "words": [
+            "тул | because / since / so | tul",
+            "учир | reason / because | uchir",
+            "тиймээс | therefore / so | tiimees",
+            "гэхдээ | however / but | gekhdee",
+            "хэдийгээр | although / even though | khediigeer",
+            "учир нь | because (clause starter) | uchir n'",
+            "магадгүй | maybe / perhaps | magadgüi",
+            "мэдээж | of course / certainly | medeej",
+            "үнэхээр | truly / really | ünekheer",
+            "бараг | almost / nearly | barag"
+          ],
+          "sentences": [
+            "Өнөөдөр бороо орж байгаа тул би гэртээ байна | Since it's raining today, I'm staying home",
+            "Тиймээс бид эрт гарна | Therefore we will leave early",
+            "Магадгүй маргааш дулаахан болно | Maybe tomorrow will be warm",
+            "Мэдээж, би тусална | Of course, I will help"
+          ]
+        },
+        {
+          "id": "discourse-particles",
+          "title": "Conversational Particles",
+          "icon": "💬",
+          "intro": "Sentence-final particles like шүү (emphasis/reminder), даа (gentle suggestion/emphasis), and л (just/indeed) add natural spoken nuance.",
+          "words": [
+            "шүү | emphasis / right? / mind you | shüü",
+            "даа | gentle emphasis / suggestion | daa",
+            "л | just / emphatic particle | l",
+            "ч | even / also (after words) | ch",
+            "бүх | all / every | bükh",
+            "бүр | every / even more | bür",
+            "хэзээ ч | never (with negative) | khezee ch",
+            "юу ч | nothing (with negative) | yuu ch",
+            "хэн ч | no one (with negative) | khen ch",
+            "хаа ч | nowhere (with negative) | khaa ch"
+          ],
+          "sentences": [
+            "Маргааш мартваа шүү | Don't forget tomorrow, okay?",
+            "Би хэзээ ч үүнийг мартахгүй | I will never forget this",
+            "Бүх хүн бэлэн байна | Everyone is ready",
+            "Тэр одоо энд байхгүй л байна | He/She is just not here right now"
+          ]
+        },
+        {
+          "id": "quantities-degree",
+          "title": "Amounts, Degree & Extent",
+          "icon": "📏",
+          "intro": "Words like маш (very), хэтэрхий (too/excessively), and бүрэн (completely) scale adjectives and adverbs naturally.",
+          "words": [
+            "их | much / many / great | ikh",
+            "маш | very | mash",
+            "хэтэрхий | too / overly | kheterkhii",
+            "хангалттай | enough / sufficient | khangaltai",
+            "бүрэн | completely / fully | büren",
+            "ерөнхийдөө | generally / in general | yerönkhiidöö",
+            "ялангуяа | especially | yalanguyaa",
+            "хамгийн | most (-est superlative) | khamgiin",
+            "шинээр | newly / anew | shineer",
+            "дахин | again / once more | dakhin"
+          ],
+          "sentences": [
+            "Энэ хэтэрхий үнэтэй байна | This is too expensive",
+            "Бид цаг хугацаа хангалттай байна | We have enough time",
+            "Ялангуяа өвөл их хүйтэн байдаг | Especially in winter it is very cold",
+            "Дахин нэг удаа хэлээч | Please say it once more"
+          ]
+        }
+      ],
+      "review": {
+        "id": "review-society-work-connectors",
+        "title": "Course Final Review",
+        "icon": "🏆",
+        "intro": "Final review! Pass this checkpoint to complete all 10 units of your Mongolian course.",
+        "words": [
+          "төсөл | project | tösel",
+          "мэдээлэл | information / news | medeelel",
+          "соёл | culture | soyol",
+          "тул | because / since / so | tul",
+          "тиймээс | therefore / so | tiimees",
+          "магадгүй | maybe / perhaps | magadgüi",
+          "шүү | emphasis / right? / mind you | shüü",
+          "хэзээ ч | never (with negative) | khezee ch",
+          "хангалттай | enough / sufficient | khangaltai",
+          "дахин | again / once more | dakhin"
+        ],
+        "sentences": [
+          "Бид шинэ төсөл дээр ажиллаж байна | We are working on a new project",
+          "Өнөөдөр бороо орж байгаа тул би гэртээ байна | Since it's raining today, I'm staying home",
+          "Би хэзээ ч үүнийг мартахгүй | I will never forget this",
+          "Дахин нэг удаа хэлээч | Please say it once more"
+        ]
       }
     }
   ]
