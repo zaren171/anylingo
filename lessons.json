@@ -1,0 +1,36 @@
+{
+  "course": { "title": "Mongolian", "from": "English", "to": "Монгол", "ttsLang": "mn-MN", "questions": 10 },
+  "lessons": [
+    {
+      "id": "greetings", "title": "Greetings", "icon": "👋",
+      "intro": "Mongolian is written in Cyrillic. Two special letters: Ө (like German ö) and Ү (like German ü).",
+      "words": [
+        "Сайн уу | Hello | sain uu",
+        "Сайн байна уу | Hello (formal) | sain baina uu",
+        "Өглөөний мэнд | Good morning | öglöönii mend",
+        "Баярлалаа | Thank you / Thanks | bayarlalaa",
+        "Баяртай | Goodbye | bayartai",
+        "Тийм | Yes | tiim",
+        "Үгүй | No | üguii",
+        "Уучлаарай | Sorry / Excuse me | uuchlaarai"
+      ],
+      "sentences": ["Тийм, баярлалаа | Yes, thank you", "Үгүй, баярлалаа | No, thank you"]
+    },
+    {
+      "id": "food", "title": "Food & Drink", "icon": "🍵",
+      "words": [
+        "ус | water | us", "цай | tea | tsai", "сүү | milk | süü", "талх | bread | talkh",
+        "мах | meat | makh", "будаа | rice | budaa", "жимс | fruit | jims", "кофе | coffee | kofe"
+      ],
+      "sentences": ["Би цай уумаар байна | I want to drink tea", "Надад ус өгнө үү | Please give me water"]
+    },
+    {
+      "id": "intro", "title": "Introductions", "icon": "🙋",
+      "words": [
+        "Би | I | bi", "Чи | you (informal) | chi", "Та | you (formal) | ta",
+        "нэр | name | ner", "хэн | who | khen", "юу | what | yuu", "энэ | this | ene"
+      ],
+      "sentences": ["Миний нэр Алекс | My name is Alex", "Таны нэр хэн бэ? | What is your name?", "Энэ юу вэ? | What is this?"]
+    }
+  ]
+}
