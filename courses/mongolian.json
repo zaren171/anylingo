@@ -85,6 +85,92 @@
           ]
         },
         {
+          "id": "story-good-morning",
+          "title": "Good Morning!",
+          "icon": "📖",
+          "story": true,
+          "intro": "Saraa meets someone new in the morning.",
+          "characters": {
+            "Сараа": "👩",
+            "Болд": "🧑",
+            "Тэмүүжин": "👨"
+          },
+          "steps": [
+            {
+              "speaker": "Сараа",
+              "line": "Өглөөний мэнд! | Good morning! | Öglöönii mend!"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Өглөөний мэнд! Та сайн байна уу? | Good morning! How are you? | Öglöönii mend! Ta sain baina uu?"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Тийм, би сайн байна. Баярлалаа! | Yes, I am well. Thank you! | Tiim, bi sain baina. Bayarlalaa!"
+            },
+            {
+              "question": "When are Saraa and Bold meeting?",
+              "options": [
+                "In the morning",
+                "In the evening",
+                "In the afternoon"
+              ],
+              "answer": "In the morning"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Уучлаарай, таны нэр хэн бэ? | Excuse me, what is your name? | Uuchlaarai, tany ner khen be?"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Миний нэр Сараа. Таны нэр хэн бэ? | My name is Saraa. What is your name? | Minii ner Saraa. Tany ner khen be?"
+            },
+            {
+              "speaker": "Болд",
+              "fill": "____ нэр Болд. | My name is Bold. | Minii ner Bold.",
+              "options": [
+                "Миний",
+                "Таны",
+                "Хэн"
+              ],
+              "answer": "Миний"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Тэр хэн бэ? | Who is that? | Ter khen be?"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Тэр Тэмүүжин. Тэр миний найз. | That is Temuujin. He is my friend. | Ter Temüüjin. Ter minii naiz."
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Сайн уу, Болд! Сайн байна уу, Сараа! | Hello, Bold! Hello, Saraa! | Sain uu, Bold! Sain baina uu, Saraa!"
+            },
+            {
+              "question": "Who is Temuujin?",
+              "options": [
+                "Bold's friend",
+                "Saraa's teacher",
+                "A stranger"
+              ],
+              "answer": "Bold's friend"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Бид найзууд! Баяртай! | We are friends! Goodbye! | Bid naizuud! Bayartai!"
+            },
+            {
+              "match": [
+                "Өглөөний мэнд | Good morning",
+                "нэр | name",
+                "найз | friend",
+                "Баярлалаа | Thank you"
+              ]
+            }
+          ]
+        },
+        {
           "id": "connectors",
           "title": "Essential Connectors",
           "icon": "🔗",
@@ -154,6 +240,84 @@
             "Уучлаарай, би мэдэхгүй | Sorry, I don't know",
             "Энд болох уу? | Is it okay here?",
             "Зүгээр, зүгээр | It's fine, no problem"
+          ]
+        },
+        {
+          "id": "story-where-is-bold",
+          "title": "Where Is Bold?",
+          "icon": "📖",
+          "story": true,
+          "intro": "Saraa is looking for her friend Bold in the evening.",
+          "characters": {
+            "Сараа": "👩",
+            "Тэмүүжин": "👨",
+            "Болд": "🧑"
+          },
+          "steps": [
+            {
+              "speaker": "Сараа",
+              "line": "Оройн мэнд, Тэмүүжин! | Good evening, Temuujin! | Oroin mend, Temüüjin!"
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Оройн мэнд, Сараа! Чи сайн уу? | Good evening, Saraa! Are you well? | Oroin mend, Saraa! Chi sain uu?"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Би сайн байна. Харин Болд хаана байна вэ? | I am well. However, where is Bold? | Bi sain baina. Kharin Bold khaana baina ve?"
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Болд одоо энд байхгүй. | Bold is not here now. | Bold odoo end baikhgüi."
+            },
+            {
+              "question": "Is Bold with Temuujin right now?",
+              "options": [
+                "No, he is not there",
+                "Yes, he is right there",
+                "No, he is angry"
+              ],
+              "answer": "No, he is not there"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Яагаад? Тэр тэнд байна уу? | Why? Is he over there? | Yaagaad? Ter tend baina uu?"
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Уучлаарай, би мэдэхгүй. Түр хүлээгээрэй! | Sorry, I don't know. Please wait a moment! | Uuchlaarai, bi medekhgüi. Tür khüleegeerei!"
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "fill": "Тэр одоо ____ байна! | He is here now! | Ter odoo end baina!",
+              "options": [
+                "энд",
+                "хэн",
+                "үгүй"
+              ],
+              "answer": "энд"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Уучлаарай! Би одоо энд байна. | Sorry! I am here now. | Uuchlaarai! Bi odoo end baina."
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Зүгээр, зүгээр! Энэ маш сайн. | It's fine, no problem! This is very good. | Zügeer, zügeer! Ene mash sain."
+            },
+            {
+              "question": "How does Saraa react when Bold arrives late?",
+              "options": [
+                "She says it's fine",
+                "She says it is not allowed",
+                "She says goodbye immediately"
+              ],
+              "answer": "She says it's fine"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Баярлалаа, баяртай уулзъя! | Thank you, see you later! | Bayarlalaa, bayartai uulzya!"
+            }
           ]
         }
       ],
@@ -260,6 +424,87 @@
           ]
         },
         {
+          "id": "story-hot-milk-tea",
+          "title": "Hot Milk Tea",
+          "icon": "📖",
+          "story": true,
+          "intro": "Bold and Saraa share tea, dumplings, and soup.",
+          "characters": {
+            "Болд": "🧑",
+            "Сараа": "👩"
+          },
+          "steps": [
+            {
+              "speaker": "Болд",
+              "line": "Сайн уу, Сараа! Хоол энд байна. | Hello, Saraa! The food is here. | Sain uu, Saraa! Khool end baina."
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Баярлалаа! Надад халуун сүүтэй цай өгнө үү. | Thank you! Please give me hot milk tea. | Bayarlalaa! Nadad khaluun süütei tsai ögnö üü."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Элсэн чихэр байна уу? | Do you want sugar? (Is there sugar?) | Elsen chikher baina uu?"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Үгүй, би чихэргүй цай уумаар байна. | No, I want to drink tea without sugar. | Ügüi, bi chikhergüi tsai uumaar baina."
+            },
+            {
+              "question": "How does Saraa want her tea?",
+              "options": [
+                "Hot with milk and without sugar",
+                "Cold with sugar",
+                "She wants coffee instead"
+              ],
+              "answer": "Hot with milk and without sugar"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Тийм, нэг аяга сүүтэй цай! Бас бууз, шөл энд байна. | Yes, one cup of milk tea! Also dumplings and soup are here. | Tiim, neg ayaga süütei tsai! Bas buuz, shöl end baina."
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Энэ бууз маш амттай байна! Харин шөлөнд давс байна уу? | These dumplings are very delicious! However, is there salt in the soup? | Ene buuz mash amttai baina! Kharin shölönd davs baina uu?"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Уучлаарай, шөлөнд давс байхгүй. | Sorry, there is no salt in the soup. | Uuchlaarai, shölönd davs baikhgüi."
+            },
+            {
+              "speaker": "Сараа",
+              "fill": "Зүгээр! Би ____ идмээр байна. | It's fine! I want to eat an apple. | Zügeer! Bi alim idmeer baina.",
+              "options": [
+                "алим",
+                "кофе",
+                "аяга"
+              ],
+              "answer": "алим"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Энд алим, гадил бас байна! | Apples and bananas are also here! | End alim, gadil bas baina!"
+            },
+            {
+              "question": "What does Saraa decide to eat after hearing the soup has no salt?",
+              "options": [
+                "An apple",
+                "Rice and meat",
+                "Bread and cheese"
+              ],
+              "answer": "An apple"
+            },
+            {
+              "match": [
+                "сүүтэй цай | milk tea",
+                "бууз | steamed dumplings",
+                "шөл | soup",
+                "давс | salt"
+              ]
+            }
+          ]
+        },
+        {
           "id": "tastes-meals",
           "title": "Meals & Tastes",
           "icon": "🍽️",
@@ -329,6 +574,86 @@
             "Энэ маш үнэтэй байна | This is very expensive",
             "Би шинэ ном авмаар байна | I want to buy a new book",
             "Жижиг цүнх байна уу? | Do you have a small bag?"
+          ]
+        },
+        {
+          "id": "story-where-is-bag",
+          "title": "Where Is My Bag?",
+          "icon": "📖",
+          "story": true,
+          "intro": "Bold wants to buy a new book at the shop, but something is missing.",
+          "characters": {
+            "Болд": "🧑",
+            "Худалдагч": "🛍️"
+          },
+          "steps": [
+            {
+              "narrator": "Болд шинэ дэлгүүрт байна. | Bold is in a new shop. | Bold shine delgüürt baina."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Сайн байна уу! Би шинэ ном авмаар байна. | Hello! I want to buy a new book. | Sain baina uu! Bi shine nom avmaar baina."
+            },
+            {
+              "speaker": "Худалдагч",
+              "line": "Сайн байна уу! Энэ ном маш сайн. | Hello! This book is very good. | Sain baina uu! Ene nom mash sain."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Энэ ямар үнэтэй вэ? | How much does this cost? | Ene yamar ünetei ve?"
+            },
+            {
+              "speaker": "Худалдагч",
+              "line": "Маш хямд байна! | It is very cheap! | Mash khyamd baina!"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Сайн байна! Гэхдээ... миний цүнх хаана байна вэ? | Good! However... where is my bag? | Sain baina! Gekhdee... minii tsünkh khaana baina ve?"
+            },
+            {
+              "question": "What is Bold's problem at the shop?",
+              "options": [
+                "He cannot find his bag",
+                "The book is too expensive",
+                "The shop is closed"
+              ],
+              "answer": "He cannot find his bag"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Миний мөнгө, утас, түлхүүр цүнхэнд байна! | My money, phone, and key are in the bag! | Minii möngö, utas, tülkhüür tsünkhend baina!"
+            },
+            {
+              "speaker": "Худалдагч",
+              "line": "Таны цүнх том уу, жижиг үү? | Is your bag big or small? | Tany tsünkh tom uu, jijig üü?"
+            },
+            {
+              "speaker": "Болд",
+              "fill": "Миний цүнх ____. | My bag is small. | Minii tsünkh jijig.",
+              "options": [
+                "жижиг",
+                "халуун",
+                "амттай"
+              ],
+              "answer": "жижиг"
+            },
+            {
+              "speaker": "Худалдагч",
+              "line": "Тэнд, сандал дээр жижиг цүнх байна! | There, on the chair, there is a small bag! | Tend, sandal deer jijig tsünkh baina!"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Тийм, миний цүнх! Маш их баярлалаа! | Yes, my bag! Thank you very much! | Tiim, minii tsünkh! Mash ikh bayarlalaa!"
+            },
+            {
+              "question": "Where was Bold's bag?",
+              "options": [
+                "On a chair",
+                "On the table",
+                "Outside the door"
+              ],
+              "answer": "On a chair"
+            }
           ]
         }
       ],
@@ -436,6 +761,81 @@
           ]
         },
         {
+          "id": "story-what-time",
+          "title": "What Time Is It?",
+          "icon": "📖",
+          "story": true,
+          "intro": "Bold checks the time before meeting Saraa for tea.",
+          "characters": {
+            "Болд": "🧑",
+            "Сараа": "👩",
+            "Худалдагч": "🛍️"
+          },
+          "steps": [
+            {
+              "narrator": "Болд оройтож байна! | Bold is running late! | Bold oroitoj baina!"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Одоо хэдэн цаг болж байна вэ? | What time is it now? | Odoo kheden tsag bolj baina ve?"
+            },
+            {
+              "narrator": "Утас дээр гурван цаг хагас байна! | On the phone it is half past three! | Utas deer gurvan tsag khagas baina!"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Үгүй ээ! Би гурван цагт Сараатай уулзана! | Oh no! I'm meeting Saraa at three o'clock! | Ügüi ee! Bi gurvan tsagt Saraatai uulzana!"
+            },
+            {
+              "question": "Why is Bold worried?",
+              "options": [
+                "It is 3:30 and he was supposed to meet Saraa at 3:00",
+                "He forgot his phone at the shop",
+                "He has no money for tea"
+              ],
+              "answer": "It is 3:30 and he was supposed to meet Saraa at 3:00"
+            },
+            {
+              "narrator": "Болд одоо энд байна. | Bold is here now. | Bold odoo end baina."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Уучлаарай, Сараа! Би гучин минут оройтлоо. | Sorry, Saraa! I was thirty minutes late. | Uuchlaarai, Saraa! Bi guchin minut oroitloo."
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Зүгээр, зүгээр! Би арван минутын өмнө ирсэн. | It's fine! I came ten minutes ago. | Zügeer, zügeer! Bi arvan minutyn ömnö irsen."
+            },
+            {
+              "speaker": "Болд",
+              "fill": "____ аяга халуун цай өгнө үү! | Please give two cups of hot tea! | Khoyor ayaga khaluun tsai ögnö üü!",
+              "options": [
+                "Хоёр",
+                "Зуун",
+                "Тэг"
+              ],
+              "answer": "Хоёр"
+            },
+            {
+              "speaker": "Худалдагч",
+              "line": "Хоёр цай таван мянган төгрөг байна. | Two teas are five thousand tugriks. | Khoyor tsai tavan myangan tögrög baina."
+            },
+            {
+              "question": "How much do the two cups of tea cost?",
+              "options": [
+                "5,000 tugriks",
+                "30 tugriks",
+                "100 tugriks"
+              ],
+              "answer": "5,000 tugriks"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Энэ цай маш амттай. Баярлалаа, Болд! | This tea is very delicious. Thank you, Bold! | Ene tsai mash amttai. Bayarlalaa, Bold!"
+            }
+          ]
+        },
+        {
           "id": "days-relative",
           "title": "Days & Relative Time",
           "icon": "📅",
@@ -505,6 +905,87 @@
             "Өвөл маш хүйтэн болдог | Winter gets very cold",
             "Долдугаар сард Наадам болдог | Naadam takes place in July",
             "Энэ жил хоёр мянга хорин зургаан он | This year is 2026"
+          ]
+        },
+        {
+          "id": "story-free-on-friday",
+          "title": "Free on Friday?",
+          "icon": "📖",
+          "story": true,
+          "intro": "Temuujin and Bold try to pick a day to meet this week.",
+          "characters": {
+            "Тэмүүжин": "👨",
+            "Болд": "🧑"
+          },
+          "steps": [
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Сайн уу, Болд! Өнөөдөр ямар өдөр вэ? | Hello, Bold! What day is today? | Sain uu, Bold! Önöödör yamar ödör ve?"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Өнөөдөр Даваа гараг. | Today is Monday. | Önöödör Davaa garag."
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Чи Мягмар гарагт завтай юу? | Are you free on Tuesday? | Chi Myagmar garagt zavtai yuu?"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Үгүй, Мягмар гарагт би завгүй. Өчигдөр ч бас завгүй байсан. | No, on Tuesday I am busy. Yesterday I was also busy. | Ügüi, Myagmar garagt bi zavgüi. Öchigdör ch bas zavgüi baisan."
+            },
+            {
+              "question": "Can Bold meet on Tuesday?",
+              "options": [
+                "No, he is busy",
+                "Yes, he is free all day",
+                "Only at night"
+              ],
+              "answer": "No, he is busy"
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Харин Баасан гарагт чи завтай юу? | What about Friday, are you free? | Kharin Baasan garagt chi zavtai yuu?"
+            },
+            {
+              "speaker": "Болд",
+              "fill": "Тийм, Баасан гарагт би ____! | Yes, on Friday I am free! | Tiim, Baasan garagt bi zavtai!",
+              "options": [
+                "завтай",
+                "завгүй",
+                "өчигдөр"
+              ],
+              "answer": "завтай"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Бямба, Ням гарагт амралтын өдөр. | Saturday and Sunday are the weekend. | Byamba, Nyam garagt amraltyn ödör."
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Сайн байна! Одоо зун, долдугаар сард Наадам болдог! | Great! Now it is summer, and Naadam takes place in July! | Sain baina! Odoo zun, doldugaar sard Naadam boldog!"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Тийм! Баасан гарагт өглөө эрт уулзъя! | Yes! Let's meet early Friday morning! | Tiim! Baasan garagt öglöö ert uulzya!"
+            },
+            {
+              "question": "When will Bold and Temuujin meet?",
+              "options": [
+                "Early Friday morning",
+                "Tuesday afternoon",
+                "Sunday evening"
+              ],
+              "answer": "Early Friday morning"
+            },
+            {
+              "match": [
+                "Даваа гараг | Monday",
+                "Баасан гараг | Friday",
+                "завтай | free / available",
+                "зун | summer"
+              ]
+            }
           ]
         }
       ],
@@ -611,6 +1092,75 @@
           ]
         },
         {
+          "id": "story-big-family",
+          "title": "A Big Family",
+          "icon": "📖",
+          "story": true,
+          "intro": "Bold asks Saraa about her family.",
+          "characters": {
+            "Болд": "🧑",
+            "Сараа": "👩"
+          },
+          "steps": [
+            {
+              "speaker": "Болд",
+              "line": "Сараа, энэ хэн бэ? Чиний ах уу? | Saraa, who is this? Your older brother? | Saraa, ene khen be? Chinii akh uu?"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Үгүй, энэ миний нөхөр! Тэр гучин таван настай. | No, this is my husband! He is thirty-five years old. | Ügüi, ene minii nökhör! Ter guchin tavan nastai."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Уучлаарай! Танай гэр бүл том уу? | Sorry! Is your family big? | Uuchlaarai! Tanai ger bül tom uu?"
+            },
+            {
+              "question": "Who did Bold mistake for Saraa's older brother?",
+              "options": [
+                "Her husband",
+                "Her father",
+                "Her grandfather"
+              ],
+              "answer": "Her husband"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Тийм, миний гэр бүл том. Надад нэг ах, хоёр дүү байна. | Yes, my family is big. I have one older brother and two younger siblings. | Tiim, minii ger bül tom. Nadad neg akh, khoyor düü baina."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Чиний ах хэдэн настай вэ? | How old is your older brother? | Chinii akh kheden nastai ve?"
+            },
+            {
+              "speaker": "Сараа",
+              "fill": "Тэр ____ өндөр, бас дөчин настай. | He is very tall, and forty years old. | Ter mash öndör, bas döchin nastai.",
+              "options": [
+                "маш",
+                "намхан",
+                "залуу"
+              ],
+              "answer": "маш"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Миний ээж, аав энд байна. Харин өвөө, эмээ хөдөө амьдардаг. | My mom and dad are here. However, grandfather and grandmother live in the countryside. | Minii eej, aav end baina. Kharin övöö, emee khödöö amidardag."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Та бид олон хамаатантай, сайхан гэр бүл байна! | You have many relatives, a lovely family! | Ta olon khamaatantai, saikhan ger bül baina!"
+            },
+            {
+              "question": "Where do Saraa's grandparents live?",
+              "options": [
+                "In the countryside",
+                "At a hotel",
+                "Next to the shop"
+              ],
+              "answer": "In the countryside"
+            }
+          ]
+        },
+        {
           "id": "professions",
           "title": "Jobs & Occupations",
           "icon": "💼",
@@ -680,6 +1230,79 @@
             "Тэр үргэлж тайван байдаг | He/She is always calm",
             "Би дуу хөгжимд дуртай | I like music",
             "Тэд маш эелдэг хүмүүс | They are very polite people"
+          ]
+        },
+        {
+          "id": "story-from-america",
+          "title": "From America",
+          "icon": "📖",
+          "story": true,
+          "intro": "Bold meets Alex, who came from abroad and speaks Mongolian.",
+          "characters": {
+            "Болд": "🧑",
+            "Алекс": "🧔"
+          },
+          "steps": [
+            {
+              "speaker": "Болд",
+              "line": "Сайн байна уу! Та аль улсаас ирсэн бэ? | Hello! Which country are you from? | Sain baina uu! Ta al' ulsaas irsen be?"
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Сайн байна уу! Би Америкаас ирсэн. Миний нэр Алекс. | Hello! I came from America. My name is Alex. | Sain baina uu! Bi Amerikaas irsen. Minii ner Aleks."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Та монгол хэл сайн ярьдаг юм байна! Та оюутан уу? | You speak Mongolian well! Are you a university student? | Ta mongol khel sain yaridag yum baina! Ta oyuutan uu?"
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Үгүй, би инженер хүн. Монгол хэл сурах маш сонирхолтой! | No, I am an engineer. Learning Mongolian is very interesting! | Ügüi, bi injener khün. Mongol khel surakh mash sonirkholtoi!"
+            },
+            {
+              "question": "What is Alex's profession?",
+              "options": [
+                "Engineer",
+                "Teacher",
+                "Doctor"
+              ],
+              "answer": "Engineer"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Миний ээж багш, миний эгч эмч. | My mother is a teacher, and my older sister is a doctor. | Minii eej bagsh, minii egch emch."
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Сайхан байна! Эндхийн хүмүүс маш эелдэг, хөгжилтэй юм байна. | Nice! The people here are very polite and cheerful. | Saikhan baina! Endkhiin khümüüs mash eyeldeg, khögjiltei yum baina."
+            },
+            {
+              "speaker": "Болд",
+              "fill": "Баярлалаа! Би монгол дуу хөгжимд ____. | Thank you! I like Mongolian music. | Bayarlalaa! Bi mongol duu khögjimd durtai.",
+              "options": [
+                "дуртай",
+                "яарсан",
+                "уйтгартай"
+              ],
+              "answer": "дуртай"
+            },
+            {
+              "question": "How does Alex describe the people he met?",
+              "options": [
+                "Polite and cheerful",
+                "Hurried and boring",
+                "Quiet and old"
+              ],
+              "answer": "Polite and cheerful"
+            },
+            {
+              "match": [
+                "инженер | engineer",
+                "багш | teacher",
+                "сонирхолтой | interesting",
+                "эелдэг | polite / kind"
+              ]
+            }
           ]
         }
       ],
@@ -786,6 +1409,74 @@
           ]
         },
         {
+          "id": "story-where-is-cat",
+          "title": "Where Is the Cat?",
+          "icon": "📖",
+          "story": true,
+          "intro": "Saraa and Bold search the house for a missing cat.",
+          "characters": {
+            "Сараа": "👩",
+            "Болд": "🧑"
+          },
+          "steps": [
+            {
+              "speaker": "Сараа",
+              "line": "Болд! Миний муур өрөөнд байхгүй байна! | Bold! My cat is not in the room! | Bold! Minii muur öröönd baikhgüi baina!"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Зүгээр, зүгээр! Гал тогоонд байна уу? | It's okay! Is it in the kitchen? | Zügeer, zügeer! Gal togoond baina uu?"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Үгүй, гал тогоонд байхгүй. Ширээн доор байна уу? | No, it's not in the kitchen. Is it under the table? | Ügüi, gal togoond baikhgüi. Shireen door baina uu?"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Ширээн доор зөвхөн цүнх байна. Хаалганы дэргэд байхгүй. | Under the table there is only a bag. Not next to the door either. | Shireen door zövkhön tsünkh baina. Khaalganii derged baikhgüi."
+            },
+            {
+              "question": "What did Bold find under the table?",
+              "options": [
+                "Only a bag",
+                "The cat",
+                "A cup of tea"
+              ],
+              "answer": "Only a bag"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Гадна байна уу? Парк эндээс ойр байна! | Is it outside? The park is near here! | Gadna baina uu? Park endees oir baina!"
+            },
+            {
+              "narrator": "Тэд байшингийн гадна байна. | They are outside the building. | Ted baishingiin gadna baina."
+            },
+            {
+              "speaker": "Болд",
+              "fill": "Энд байна! Муур байшингийн ____ байна! | Here it is! The cat is in front of the building! | End baina! Muur baishingiin urd baina!",
+              "options": [
+                "урд",
+                "дуртай",
+                "өглөө"
+              ],
+              "answer": "урд"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Өө, хөөрхөн муур! Чи гэрээс хол байхгүй! | Oh, cute cat! You are not far from home! | Öö, khöörkhön muur! Chi gerees khol baikhgüi!"
+            },
+            {
+              "question": "Where was the cat?",
+              "options": [
+                "Outside in front of the building",
+                "Inside the kitchen",
+                "At the school"
+              ],
+              "answer": "Outside in front of the building"
+            }
+          ]
+        },
+        {
           "id": "cardinal-turns",
           "title": "Directions & Turns",
           "icon": "🗺️",
@@ -855,6 +1546,83 @@
             "Та хэзээ ирэх вэ? | When will you come?",
             "Бид гэртээ буцъя | Let's go back home",
             "Түр хүлээгээрэй, би оръё | Please wait a moment, I'll come in"
+          ]
+        },
+        {
+          "id": "story-wrong-bus",
+          "title": "The Wrong Bus",
+          "icon": "📖",
+          "story": true,
+          "intro": "Alex asks the bus driver for directions to the restaurant.",
+          "characters": {
+            "Алекс": "🧔",
+            "Жолооч": "🚌",
+            "Болд": "🧑"
+          },
+          "steps": [
+            {
+              "speaker": "Алекс",
+              "line": "Сайн байна уу, жолооч! Энэ автобус ресторан руу явах уу? | Hello, driver! Does this bus go to the restaurant? | Sain baina uu, jolooch! Ene avtobus restoran ruu yavakh uu?"
+            },
+            {
+              "speaker": "Жолооч",
+              "line": "Үгүй ээ, энэ автобус их сургуулийн зүгт явдаг. | No, this bus goes toward the university. | Ügüi ee, ene avtobus ikh surguuliin zügt yavdag."
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Өө! Ресторан эндээс хол уу? | Oh! Is the restaurant far from here? | Öö! Restoran endees khol uu?"
+            },
+            {
+              "speaker": "Жолооч",
+              "line": "Үгүй, ойрхон. Автобуснаас гараад чигээрээ яваад зүүн эргээрэй! | No, it's close. Exit the bus, go straight, and turn left! | Ügüi, oirkhon. Avtobusnaas garaad chigeeree yavaad züün ergeerei!"
+            },
+            {
+              "question": "What directions does the driver give Alex?",
+              "options": [
+                "Exit the bus, go straight, and turn left",
+                "Stay on the bus until the university",
+                "Go straight and turn right"
+              ],
+              "answer": "Exit the bus, go straight, and turn left"
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Ойлголоо, баярлалаа! | Understood, thank you! | Oilgoloo, bayarlalaa!"
+            },
+            {
+              "narrator": "Алекс таван минут алхаад ресторанд хүрэв. | Alex walked for five minutes and arrived at the restaurant. | Aleks tavan minut alkhaad restorand khürev."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Алекс, чи ирлээ! Би чамайг хүлээж байсан! | Alex, you arrived! I was waiting for you! | Aleks, chi irlee! Bi chamaig khüleej baisan!"
+            },
+            {
+              "speaker": "Алекс",
+              "fill": "Уучлаарай, би ____ ирлээ! | Sorry, I came walking! | Uuchlaarai, bi alkhaj irlee!",
+              "options": [
+                "алхаж",
+                "онгоцоор",
+                "мориор"
+              ],
+              "answer": "алхаж"
+            },
+            {
+              "question": "How did Alex get to the restaurant after leaving the bus?",
+              "options": [
+                "He walked",
+                "He rode a horse",
+                "He took a train"
+              ],
+              "answer": "He walked"
+            },
+            {
+              "match": [
+                "автобус | bus",
+                "чигээрээ | straight ahead",
+                "зүүн | left / east",
+                "алхах | to walk"
+              ]
+            }
           ]
         }
       ],
@@ -961,6 +1729,74 @@
           ]
         },
         {
+          "id": "story-studying-together",
+          "title": "Studying Together",
+          "icon": "📖",
+          "story": true,
+          "intro": "Saraa helps Alex while they read and write new Mongolian words.",
+          "characters": {
+            "Сараа": "👩",
+            "Алекс": "🧔"
+          },
+          "steps": [
+            {
+              "speaker": "Сараа",
+              "line": "Алекс, чи юу хийж байна вэ? | Alex, what are you doing? | Aleks, chi yuu khiij baina ve?"
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Би монгол ном уншиж, шинэ үг бичиж байна. | I am reading a Mongolian book and writing new words. | Bi mongol nom unshij, shine üg bichij baina."
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Сайн байна! Чи үгсийг сайн ойлгож байна уу? | Great! Do you understand the words well? | Sain baina! Chi ügsiig sain oilgoj baina uu?"
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Тийм, гэхдээ би энэ үгийг мартчихжээ. Би нэг асуулт асууж болох уу? | Yes, but I forgot this word. May I ask one question? | Tiim, gekhdee bi ene ügiig martchikhjee. Bi neg asuult asuuj bolokh uu?"
+            },
+            {
+              "question": "Why does Alex want to ask Saraa a question?",
+              "options": [
+                "He forgot a word",
+                "He cannot find his pen",
+                "He wants to close the book"
+              ],
+              "answer": "He forgot a word"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Болно! Надаас асуугаарай, би чамд зааж өгье. | Yes, you may! Ask me, I will teach you. | Bolno! Nadaas asuugaarai, bi chamd zaaj ögye."
+            },
+            {
+              "speaker": "Алекс",
+              "fill": "Энэ үг \"____\" гэж юу гэсэн үг вэ? | Does this word mean \"to remember\"? | Ene üg \"sanakh\" gej yuu gesen üg ve?",
+              "options": [
+                "санах",
+                "хаах",
+                "уйлах"
+              ],
+              "answer": "санах"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Тийм, чи маш хурдан сурч байна! | Yes, you are learning very fast! | Tiim, chi mash khurdan surch baina!"
+            },
+            {
+              "narrator": "Тэр хоёр инээгээд дахин уншиж эхэллээ. | The two of them laughed and started reading again. | Ter khoyor ineegeed dakhin unshij ekhellee."
+            },
+            {
+              "question": "What does Saraa say about Alex's learning?",
+              "options": [
+                "He is learning very fast",
+                "He should stop reading",
+                "He forgot everything"
+              ],
+              "answer": "He is learning very fast"
+            }
+          ]
+        },
+        {
           "id": "giving-taking-helping",
           "title": "Giving, Taking & Helping",
           "icon": "🤲",
@@ -1030,6 +1866,72 @@
             "Орой арван нэгэн цагт унтдаг | I sleep at eleven in the evening",
             "Хүүхдүүд гадаа тоглож байна | The children are playing outside",
             "Одоо жаахан амаръя | Let's rest a little now"
+          ]
+        },
+        {
+          "id": "story-early-morning",
+          "title": "An Early Morning",
+          "icon": "📖",
+          "story": true,
+          "intro": "Bold wakes up at seven and gets ready, but needs a little help.",
+          "characters": {
+            "Болд": "🧑",
+            "Дүү": "🧒"
+          },
+          "steps": [
+            {
+              "narrator": "Болд өглөө долоон цагт сэрлээ. | Bold woke up at seven in the morning. | Bold öglöö doloon tsagt serlee."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Одоо босоод угааж, хувцаслах хэрэгтэй! | Now I need to get up, wash, and get dressed! | Odoo bosood ugaaj, khuvtsaslakh kheregtee!"
+            },
+            {
+              "narrator": "Тэр өглөөний цай бэлдэв, гэхдээ түлхүүрээ олохгүй байна. | He prepared breakfast, but cannot find his key. | Ter öglöönii tsai beldev, gekhdee tülkhüüree olokhgüi baina."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Дүү минь! Чи надад тусалж чадах уу? Би түлхүүрээ олохгүй байна! | Little sibling! Can you help me? I can't find my key! | Düü min'! Chi nadad tuslaj chadakh uu? Bi tülkhüüree olokhgüi baina!"
+            },
+            {
+              "question": "Why does Bold ask his younger sibling for help?",
+              "options": [
+                "He cannot find his key",
+                "He cannot wake up",
+                "He wants to play outside"
+              ],
+              "answer": "He cannot find his key"
+            },
+            {
+              "speaker": "Дүү",
+              "line": "Би харъя! Чи хаана тавьсан бэ? | Let me look! Where did you put it? | Bi kharya! Chi khaana tavisan be?"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Би санахгүй байна! | I don't remember! | Bi sanakhgüi baina!"
+            },
+            {
+              "speaker": "Дүү",
+              "fill": "Энд байна! Чи ____ дээр тавьсан байна! | Here it is! You put it on the table! | End baina! Chi shireen deer tavisan baina!",
+              "options": [
+                "ширээн",
+                "унтах",
+                "амрах"
+              ],
+              "answer": "ширээн"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Маш их баярлалаа! Одоо би өглөөний цайгаа дуусгаад явъя. | Thank you very much! Now I'll finish breakfast and go. | Mash ikh bayarlalaa! Odoo bi öglöönii tsaigaa duusgaad yavya."
+            },
+            {
+              "match": [
+                "сэрэх | to wake up",
+                "туслах | to help",
+                "олох | to find",
+                "дуусгах | to finish"
+              ]
+            }
           ]
         }
       ],
@@ -1136,6 +2038,71 @@
           ]
         },
         {
+          "id": "story-fathers-book",
+          "title": "Father's Book",
+          "icon": "📖",
+          "story": true,
+          "intro": "Temuujin visits Bold's home and notices an interesting history book.",
+          "characters": {
+            "Тэмүүжин": "👨",
+            "Болд": "🧑"
+          },
+          "steps": [
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Сайн уу, Болд! Танай гэрийн ширээн дээр олон номууд байна. | Hello, Bold! There are many books on your home's table. | Sain uu, Bold! Tanai geriin shireen deer olon nomuud baina."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Тийм, миний аавын номууд. Энэ номыг хараарай! | Yes, my father's books. Look at this book! | Tiim, minii aavyn nomuud. Ene nomyg kharaarai!"
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Энэ ямар ном бэ? | What book is this? | Ene yamar nom be?"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Энэ бол Монголын түүхийн ном. Би энэ номыг уншсан. | This is a book of Mongolia's history. I read this book. | Ene bol Mongolyn tüükhiin nom. Bi ene nomyg unshsan."
+            },
+            {
+              "question": "Who do the books on the table belong to?",
+              "options": [
+                "Bold's father",
+                "Temuujin's sister",
+                "A university student"
+              ],
+              "answer": "Bold's father"
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Сонирхолтой юм байна! Би энэ номыг уншиж болох уу? | How interesting! May I read this book? | Sonirkholtoi yum baina! Bi ene nomyg unshij bolokh uu?"
+            },
+            {
+              "speaker": "Болд",
+              "fill": "Болно, чи ____ авч уншаарай! | You may, take the book and read it! | Bolno, chi nomyg avch unshaarai!",
+              "options": [
+                "номыг",
+                "номын",
+                "номууд"
+              ],
+              "answer": "номыг"
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Баярлалаа, найз минь! Хоолыг халуун дээр нь идэцгээе! | Thank you, my friend! Let's eat the food while it is hot! | Bayarlalaa, naiz min'! Khoolyg khaluun deer n' idetsgeeye!"
+            },
+            {
+              "question": "Has Bold already read the history book?",
+              "options": [
+                "Yes, he read it",
+                "No, he hasn't opened it",
+                "He lost it"
+              ],
+              "answer": "Yes, he read it"
+            }
+          ]
+        },
+        {
           "id": "ablative-instrumental",
           "title": "From & With (-аас / -аар)",
           "icon": "↔️",
@@ -1205,6 +2172,78 @@
             "Би маргааш ажилдаа явна | I will go to work tomorrow",
             "Тэр одоо хоол хийж байна | He/She is cooking now",
             "Би өглөө бүр кофе уудаг | I drink coffee every morning"
+          ]
+        },
+        {
+          "id": "story-plans-by-phone",
+          "title": "Plans by Phone",
+          "icon": "📖",
+          "story": true,
+          "intro": "Saraa calls Bold by phone to make plans for tomorrow.",
+          "characters": {
+            "Сараа": "👩",
+            "Болд": "🧑"
+          },
+          "steps": [
+            {
+              "narrator": "Сараа Болдтой утсаар ярьж байна. | Saraa is talking with Bold by phone. | Saraa Boldtoi utsaar yarj baina."
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Сайн уу, Болд! Би одоо ажлаа дуусгаж байна. Чи юу хийж байна вэ? | Hello, Bold! I am finishing my work now. What are you doing? | Sain uu, Bold! Bi odoo ajlaa duusgaj baina. Chi yuu khiij baina ve?"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Би гэртээ хоол хийж байна. Өчигдөр би дэлгүүр явсан. | I am cooking at home. Yesterday I went to the store. | Bi gertee khool khiij baina. Öchigdör bi delgüür yavsan."
+            },
+            {
+              "question": "When did Bold go to the store?",
+              "options": [
+                "Yesterday",
+                "Tomorrow",
+                "Right now"
+              ],
+              "answer": "Yesterday"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Маргааш би найзтайгаа хамт хотын төв рүү явна. Чи хамт явах уу? | Tomorrow I will go to the city center together with my friend. Will you go together? | Margaash bi naiztaigaa khamt khotyn töv rüü yavna. Chi khamt yavakh uu?"
+            },
+            {
+              "speaker": "Болд",
+              "fill": "Тийм ээ, би маргааш ____! | Yes, I will come tomorrow! | Tiim ee, bi margaash irne!",
+              "options": [
+                "ирнэ",
+                "ирсэн",
+                "ирж байна"
+              ],
+              "answer": "ирнэ"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Сайхан! Өнөөдөр өчигдрөөс илүү дулаахан байна. | Nice! Today is warmer than yesterday. | Saikhan! Önöödör öchigdröös ilüü dulaakhan baina."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Бид монголоор ярьж, хамт цай ууна! Маргааш уулзъя! | We will speak in Mongolian and drink tea together! See you tomorrow! | Bid mongoloor yarj, khamt tsai uuna! Margaash uulzya!"
+            },
+            {
+              "question": "What will Saraa and Bold do tomorrow?",
+              "options": [
+                "Go to the city center together",
+                "Stay home and sleep",
+                "Talk only by phone"
+              ],
+              "answer": "Go to the city center together"
+            },
+            {
+              "match": [
+                "утсаар | by phone",
+                "хамт | together",
+                "явсан | went",
+                "ирнэ | will come"
+              ]
+            }
           ]
         }
       ],
@@ -1311,6 +2350,70 @@
           ]
         },
         {
+          "id": "story-day-in-steppe",
+          "title": "A Day in the Steppe",
+          "icon": "📖",
+          "story": true,
+          "intro": "Alex visits Bold's grandparents in the countryside as the weather shifts.",
+          "characters": {
+            "Алекс": "🧔",
+            "Болд": "🧑",
+            "Эмээ": "👵"
+          },
+          "steps": [
+            {
+              "narrator": "Алекс Болдын өвөө, эмээгийн гэрт хөдөө ирлээ. | Alex came to the countryside to Bold's grandparents' home. | Aleks Boldyn övöö, emeegiiin gert khödöö irlee."
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Өнөөдөр нартай, дулаахан байна! | Today is sunny and warm! | Önöödör nartai, dulaakhan baina!"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Тийм ээ! Голын дэргэд олон хонь, ямаа, морь өвс идэж байна. | Yes! Next to the river, many sheep, goats, and horses are eating grass. | Tiim ee! Goliin derged olon khoni, yamaa, mori övs idej baina."
+            },
+            {
+              "question": "What animals does Bold point out next to the river?",
+              "options": [
+                "Sheep, goats, and horses",
+                "Camels and fish",
+                "Cats and birds"
+              ],
+              "answer": "Sheep, goats, and horses"
+            },
+            {
+              "narrator": "Тэдний нохой хөгжилтэй гүйж ирлээ. | Their dog ran cheerfully over to them. | Tednii nokhoi khögjiltei güij irlee."
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Хөөрхөн нохой! Гэхдээ тэнгэрт үүл гарч, салхи сэрүүхэн болж байна. | Cute dog! However, clouds are in the sky and the wind is getting chilly. | Khöörkhön nokhoi! Gekhdee tengert üül garch, salkhi serüükhen bolj baina."
+            },
+            {
+              "speaker": "Болд",
+              "fill": "Хараарай, ____ орж байна! Гэртээ оръё! | Look, it is raining! Let's go inside the ger! | Kharaarai, boroo orj baina! Gertee oryo!",
+              "options": [
+                "бороо",
+                "цас",
+                "гол"
+              ],
+              "answer": "бороо"
+            },
+            {
+              "speaker": "Эмээ",
+              "line": "Ороорой, хүүхдүүд ээ! Халуун сүүтэй цай бэлэн байна. | Come in, children! Hot milk tea is ready. | Orooroi, khüükhdüüd ee! Khaluun süütei tsai belen baina."
+            },
+            {
+              "question": "Why did Alex and Bold hurry inside the ger?",
+              "options": [
+                "It started raining",
+                "They saw a camel",
+                "It got too hot"
+              ],
+              "answer": "It started raining"
+            }
+          ]
+        },
+        {
           "id": "colors",
           "title": "Colors",
           "icon": "🎨",
@@ -1380,6 +2483,69 @@
             "Бид ууланд алхаж зугаалсан | We hiked and strolled in the mountains",
             "Энд зураг авч болох уу? | May I take a photo here?",
             "Аялалд бүх зүйл бэлэн үү? | Is everything ready for the trip?"
+          ]
+        },
+        {
+          "id": "story-blue-lake",
+          "title": "By the Blue Lake",
+          "icon": "📖",
+          "story": true,
+          "intro": "Saraa and Temuujin camp by a mountain lake under the stars.",
+          "characters": {
+            "Сараа": "👩",
+            "Тэмүүжин": "👨"
+          },
+          "steps": [
+            {
+              "speaker": "Сараа",
+              "line": "Энэ нуурын ус ямар цэнхэр өнгөтэй юм бэ! | What a light blue color this lake water is! | Ene nuuryn us yamar tsenkher öngötei yum be!"
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Тийм ээ! Хөх тэнгэр, ногоон ой, цагаан үүл—сайхан байгаль! | Yes! Blue sky, green forest, white clouds—beautiful nature! | Tiim ee! Khökh tenger, nogoon oi, tsagaan üül—saikhan baigali!"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Би энд зураг авч болох уу? | May I take a photo here? | Bi end zurag avch bolokh uu?"
+            },
+            {
+              "speaker": "Тэмүүжин",
+              "line": "Болно! Дараа нь харанхуй болохоос өмнө шар майхнаа тавъя. | Yes! Afterwards, before it gets dark, let's set up our yellow tent. | Bolno! Daraa n' kharankhui bolokhoos ömnö shar maikhnaa tavya."
+            },
+            {
+              "question": "What color is their tent?",
+              "options": [
+                "Yellow",
+                "Green",
+                "Black"
+              ],
+              "answer": "Yellow"
+            },
+            {
+              "speaker": "Сараа",
+              "fill": "Миний ____ дотор газрын зураг, хоол бэлэн байна! | Inside my backpack, the map and food are ready! | Minii üürgevch dotor gazryn zurag, khool belen baina!",
+              "options": [
+                "үүргэвч",
+                "чулуу",
+                "шувуу"
+              ],
+              "answer": "үүргэвч"
+            },
+            {
+              "narrator": "Шөнө болж, тэд гал асаалаа. Тэнгэрт олон од харагдлаа. | Night fell, and they lit a fire. Many stars appeared in the sky. | Shönö bolj, ted gal asaalaa. Tengert olon od kharagdlaa."
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Энэ аялал маш сайхан байна! | This trip is very wonderful! | Ene ayalal mash saikhan baina!"
+            },
+            {
+              "match": [
+                "хөх | blue",
+                "майхан | tent",
+                "од | star",
+                "аялал | trip / travel"
+              ]
+            }
           ]
         }
       ],
@@ -1486,6 +2652,70 @@
           ]
         },
         {
+          "id": "story-take-care",
+          "title": "Take Care of Yourself",
+          "icon": "📖",
+          "story": true,
+          "intro": "Bold comes home tired and Saraa helps him feel better.",
+          "characters": {
+            "Сараа": "👩",
+            "Болд": "🧑"
+          },
+          "steps": [
+            {
+              "speaker": "Сараа",
+              "line": "Болд оо, чи яагаад гунигтай харагдаж байна вэ? | Bold, why do you look sad? | Bold oo, chi yaagaad gunigtai kharagdaj baina ve?"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Би их ядарсан байна. Миний толгой, хөл өвдөж байна. | I am very tired. My head and legs hurt. | Bi ikh yadarsan baina. Minii tolgoi, khöl övdöj baina."
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Битгий санаа зовоорой! Энд суугаад амар! | Don't worry! Sit here and rest! | Bitgii sanaa zovooroi! End suugaad amar!"
+            },
+            {
+              "question": "What hurts Bold?",
+              "options": [
+                "His head and legs",
+                "His eyes and ears",
+                "His hands"
+              ],
+              "answer": "His head and legs"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Халуун ус уугаад, энэ эмийг уугаарай. | Drink warm water and take this medicine. | Khaluun us uugaad, ene emiig uugaarai."
+            },
+            {
+              "speaker": "Болд",
+              "fill": "Баярлалаа, Сараа. Эрүүл ____ хамгийн чухал юм байна. | Thank you, Saraa. Health is the most important thing. | Bayarlalaa, Saraa. Erüül mend khamgiin chukhal yum baina.",
+              "options": [
+                "мэнд",
+                "өвчин",
+                "ууртай"
+              ],
+              "answer": "мэнд"
+            },
+            {
+              "narrator": "Болд нэг цаг унтаж амрав. | Bold slept and rested for one hour. | Bold neg tsag untaj amrav."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Одоо миний бие маш сайн байна! Би баяртай байна! | Now my body feels very well! I am happy! | Odoo minii bie mash sain baina! Bi bayartai baina!"
+            },
+            {
+              "question": "How does Bold feel after resting and taking medicine?",
+              "options": [
+                "Very well and happy",
+                "Still angry",
+                "More tired"
+              ],
+              "answer": "Very well and happy"
+            }
+          ]
+        },
+        {
           "id": "home-habits",
           "title": "Home Habits & Chores",
           "icon": "🧹",
@@ -1555,6 +2785,68 @@
             "Энэ зөв үү, буруу юу? | Is this right or wrong?",
             "Ямар нэг асуудал байна уу? | Is there any problem?",
             "Яаралтай тусламж хэрэгтэй | Urgent help is needed"
+          ]
+        },
+        {
+          "id": "story-leaving-house",
+          "title": "Leaving the House",
+          "icon": "📖",
+          "story": true,
+          "intro": "Alex rushes out to his Mongolian class and double-checks his home habits.",
+          "characters": {
+            "Алекс": "🧔",
+            "Багш": "👩‍🏫"
+          },
+          "steps": [
+            {
+              "narrator": "Алекс монгол хэлний хичээлдээ явахад бэлэн байна. | Alex is ready to go to his Mongolian class. | Aleks mongol khelnii khicheeldee yavakhad belen baina."
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Өнөөдрийн дадлагад би явах хэрэгтэй! Бүх зүйл бэлэн үү? | I need to go to today's practice! Is everything ready? | Önöödriin dadlagad bi yavakh kheregtee! Bükh züil belen üü?"
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Өрөөний гэрлийг унтраасан уу? Тийм, унтраасан. | Did I turn off the room light? Yes, I turned it off. | Öröönii gerliig untraasan uu? Tiim, untraasan."
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Хаалгаа түгжсэн үү? Өө, үгүй! Би мартчихжээ! | Did I lock the door? Oh, no! I forgot! | Khaalgaa tügjsen üü? Öö, ügüi! Bi martchikhjee!"
+            },
+            {
+              "question": "What did Alex forget to do before leaving?",
+              "options": [
+                "Lock the door",
+                "Turn off the light",
+                "Wash his hands"
+              ],
+              "answer": "Lock the door"
+            },
+            {
+              "speaker": "Алекс",
+              "fill": "____ байх хэрэгтэй! Одоо хаалгаа түгжье. | I need to be careful! Now let me lock the door. | Bolgoomjtoi baikh kheregtee! Odoo khaalgaa tügjye.",
+              "options": [
+                "Болгоомжтой",
+                "Ядарсан",
+                "Буруу"
+              ],
+              "answer": "Болгоомжтой"
+            },
+            {
+              "narrator": "Тэр хичээл дээрээ ирлээ. | He arrived at his class. | Ter khicheel deeree irlee."
+            },
+            {
+              "speaker": "Багш",
+              "line": "Сайн уу, Алекс! Чи байнга тууштай дадлага хийдэг, чиний ахиц маш сайн байна! | Hello, Alex! You practice consistently and regularly, your progress is very good! | Sain uu, Aleks! Chi bainga tuushtai dadlaga khiideg, chinii akhits mash sain baina!"
+            },
+            {
+              "match": [
+                "унтраах | to turn off",
+                "түгжих | to lock",
+                "болгоомжтой | careful",
+                "ахиц | progress"
+              ]
+            }
           ]
         }
       ],
@@ -1661,6 +2953,72 @@
           ]
         },
         {
+          "id": "story-cultural-project",
+          "title": "The Cultural Project",
+          "icon": "📖",
+          "story": true,
+          "intro": "Bold, Saraa, and Alex collaborate on a cultural website project.",
+          "characters": {
+            "Сараа": "👩",
+            "Болд": "🧑",
+            "Алекс": "🧔"
+          },
+          "steps": [
+            {
+              "speaker": "Сараа",
+              "line": "Сайн уу, баг аа! Өнөөдөр бидний төслийн хурал эхэлж байна. | Hello, team! Today our project meeting is starting. | Sain uu, bag aa! Önöödör bidnii tösliin khural ekhelj baina."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Би Монголын уламжлалт хөгжим, түүхийн шинэ мэдээлэл, зургуудыг шалгалаа. | I checked the new information and photos of Mongolian traditional music and history. | Bi Mongolyn ulamjlalt khögjim, tüükhiin shine medeelel, zurguudyg shalgalaa."
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Сайн санаа байна! Тэр зургуудыг сайтад хадгалсан уу? | That is a good idea! Did you save those photos on the website? | Sain sanaa baina! Ter zurguudyg saitad khadgalsan uu?"
+            },
+            {
+              "speaker": "Болд",
+              "line": "Тийм, хадгалсан! Холбоосыг та нар руу илгээлээ. | Yes, saved! I sent the link to you all. | Tiim, khadgalsan! Kholboosyg ta nar ruu ilgeelee."
+            },
+            {
+              "question": "What is the team's project about?",
+              "options": [
+                "Mongolian traditional music and history",
+                "Opening a new restaurant",
+                "Buying school buses"
+              ],
+              "answer": "Mongolian traditional music and history"
+            },
+            {
+              "speaker": "Сараа",
+              "fill": "Програм сайн ажиллаж байна, үр ____ нь маш сайн! | The program is working well, the result is very good! | Program sain ajillaj baina, ür dün n' mash sain!",
+              "options": [
+                "дүн",
+                "бэлэг",
+                "хурал"
+              ],
+              "answer": "дүн"
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Маргааш манай зочин ирнэ. Бид сайхан бэлэг бэлдсэн үү? | Tomorrow our guest will arrive. Did we prepare a nice gift? | Margaash manai zochin irne. Bid saikhan beleg beldsen üü?"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Тийм ээ! Бид маш сайн хамтран ажиллалаа! | Yes! We collaborated very well! | Tiim ee! Bid mash sain khamtran ajillalaa!"
+            },
+            {
+              "question": "Who will visit them tomorrow?",
+              "options": [
+                "Their guest",
+                "A doctor",
+                "Nobody"
+              ],
+              "answer": "Their guest"
+            }
+          ]
+        },
+        {
           "id": "cause-reason-connectors",
           "title": "Because, Therefore & Contrast",
           "icon": "🔀",
@@ -1730,6 +3088,67 @@
             "Бид цаг хугацаа хангалттай байна | We have enough time",
             "Ялангуяа өвөл их хүйтэн байдаг | Especially in winter it is very cold",
             "Дахин нэг удаа хэлээч | Please say it once more"
+          ]
+        },
+        {
+          "id": "story-always-learning",
+          "title": "Always Learning",
+          "icon": "📖",
+          "story": true,
+          "intro": "Alex celebrates finishing the Mongolian course with his friends.",
+          "characters": {
+            "Сараа": "👩",
+            "Алекс": "🧔",
+            "Болд": "🧑"
+          },
+          "steps": [
+            {
+              "speaker": "Сараа",
+              "line": "Алекс, чи монгол хэлний хичээлээ бараг бүрэн дуусгалаа шүү дээ! | Alex, you have almost completely finished your Mongolian lessons! | Aleks, chi mongol khelnii khicheelee barag büren duusgalaa shüü dee!"
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Баярлалаа! Хэдийгээр эхэндээ амаргүй байсан ч, та хоёр надад их тусалсан тул би сайн сурсан. | Thank you! Although it wasn't easy at first, because you two helped me a lot, I learned well. | Bayarlalaa! Khediigeer ekhendee amargüi baisan ch, ta khoyor nadad ikh tusalsan tul bi sain sursan."
+            },
+            {
+              "speaker": "Болд",
+              "line": "Үнэхээр шүү! Ялангуяа чи өдөр бүр дадлага хийсэн учраас одоо хангалттай сайн ярьдаг! | Truly! Especially because you practiced every day, now you speak well enough! | Ünekheer shüü! Yalanguyaa chi ödör bür dadlaga khiisen uchraas odoo khangaltattai sain yaridag!"
+            },
+            {
+              "question": "Why did Alex improve so much?",
+              "options": [
+                "His friends helped him and he practiced every day",
+                "He never studied at all",
+                "He only read one book"
+              ],
+              "answer": "His friends helped him and he practiced every day"
+            },
+            {
+              "speaker": "Алекс",
+              "line": "Би монгол соёл, найзуудаа хэзээ ч мартахгүй. Энэ миний хамгийн сайхан аялал! | I will never forget Mongolian culture and my friends. This is my best journey! | Bi mongol soyol, naizuudaa khezee ch martakhgüi. Ene minii khamgiin saikhan ayalal!"
+            },
+            {
+              "speaker": "Болд",
+              "fill": "Тиймээс одоо бүгдээрээ ____ аяга халуун цай ууя! | Therefore now let's all drink another cup of hot tea! | Tiimees odoo bügdeeree dakhin neg ayaga khaluun tsai uuya!",
+              "options": [
+                "дахин нэг",
+                "хэтэрхий",
+                "юу ч"
+              ],
+              "answer": "дахин нэг"
+            },
+            {
+              "speaker": "Сараа",
+              "line": "Мэдээж! Дараа нь дахин уулзъя даа! | Of course! Let's definitely meet again later! | Medeej! Daraa n' dakhin uulzya daa!"
+            },
+            {
+              "match": [
+                "тул | because / since",
+                "тиймээс | therefore",
+                "хэзээ ч | never",
+                "дахин | again / once more"
+              ]
+            }
           ]
         }
       ],

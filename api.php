@@ -36,6 +36,15 @@ if($a==='users'){
   if($n&&!in_array($n,$d['users'],true)){$d['users'][]=$n;$d['progress'][$n]=$d['progress'][$n]??[];save_state($dir,$file,$d);}
   emit($d);exit;
 }
+if($a==='delete_user'){
+  $n=isset($b['name'])?trim((string)$b['name']):'';
+  $n=function_exists('mb_substr')?mb_substr($n,0,40):substr($n,0,40);
+  $d['users']=array_values(array_filter($d['users'],fn($u)=>$u!==$n));
+  unset($d['progress'][$n]);
+  if(empty($d['users'])){$d['users']=['You'];$d['progress']=is_array($d['progress'])?$d['progress']:[];}
+  save_state($dir,$file,$d);
+  emit($d);exit;
+}
 if($a==='progress'){
   $n=isset($b['user'])?trim((string)$b['user']):'';
   $c=isset($b['course'])?trim((string)$b['course']):'';
